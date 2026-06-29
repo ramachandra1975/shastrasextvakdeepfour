@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nāṭyaśāstra II: Abhinaya and Embodied Expression · Series B · Part Five · Cultural Musings</title>
+<style>
+:root{
+  --bg:#0c0a08;
+  --bg-paper:#13100d;
+  --bg-card:#181410;
+  --ink:#ece3d4;
+  --ink-dim:#b8ad9a;
+  --ink-faint:#7d7263;
+  --accent:#c9933f;
+  --accent-soft:#8a6a3a;
+  --accent-deep:#5e3f1f;
+  --rule:#2c241c;
+  --sanskrit:#e0b873;
+  --serif:'Tinos','Georgia','Times New Roman',serif;
+  --display:'Spectral','Georgia',serif;
+  --max:780px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);
+  font-size:18px;line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-deep);}
+a:hover{color:var(--sanskrit);border-bottom-color:var(--accent);}
+
+header.masthead{
+  text-align:center;padding:64px 24px 40px;border-bottom:1px solid var(--rule);
+  background:radial-gradient(ellipse at top, #1b150e 0%, var(--bg) 70%);
+}
+.brand{letter-spacing:.22em;font-size:13px;color:var(--ink-faint);text-transform:uppercase;}
+.platform-sub{font-size:13px;color:var(--ink-faint);margin-top:4px;}
+.series-tag{margin-top:28px;font-size:14px;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;}
+.devanagari-strip{font-size:15px;color:var(--sanskrit);margin-top:10px;letter-spacing:.04em;}
+
+nav.toc{max-width:var(--max);margin:36px auto 0;padding:0 24px;text-align:center;font-size:14px;line-height:2.1;}
+nav.toc a{margin:0 10px;color:var(--ink-dim);border-bottom:1px dotted var(--accent-deep);}
+nav.toc a:hover{color:var(--sanskrit);}
+
+nav.allparts{
+  max-width:var(--max);margin:18px auto 0;padding:18px 24px 0;border-top:1px solid var(--rule);
+  text-align:center;font-size:13.5px;color:var(--ink-faint);line-height:1.9;
+}
+nav.allparts .current{color:var(--accent);font-weight:600;}
+nav.allparts a{color:var(--ink-dim);border-bottom:1px dotted var(--rule);}
+
+main{max-width:var(--max);margin:0 auto;padding:0 24px 80px;}
+
+.title-block{padding:56px 0 24px;text-align:center;}
+.title-block .kicker{font-size:14px;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;margin-bottom:18px;}
+.title-block h1{font-family:var(--display);font-size:42px;line-height:1.18;font-weight:600;margin:0 0 18px;color:#f4ead8;}
+.title-block h2.subtitle{font-family:var(--serif);font-style:italic;font-weight:400;font-size:21px;color:var(--ink-dim);margin:0 0 30px;line-height:1.5;}
+.meta-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:28px;font-size:14px;color:var(--ink-faint);margin-top:18px;}
+.meta-grid b{color:var(--ink-dim);font-weight:600;}
+
+.ornament{text-align:center;color:var(--accent-soft);font-size:20px;margin:40px 0;letter-spacing:.4em;}
+
+section.context-box, section.preview-box{
+  background:var(--bg-card);border:1px solid var(--rule);border-radius:4px;padding:32px 32px;margin:32px 0;
+}
+section.context-box h3, section.preview-box h3{font-family:var(--display);color:var(--sanskrit);font-size:20px;margin-top:0;}
+section.context-box h4, section.preview-box h4{font-size:16px;color:var(--ink-dim);margin:24px 0 8px;text-transform:uppercase;letter-spacing:.06em;}
+
+table.partmap{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;}
+table.partmap th, table.partmap td{border:1px solid var(--rule);padding:10px 12px;text-align:left;vertical-align:top;}
+table.partmap th{background:#1d170f;color:var(--accent);font-weight:600;}
+table.partmap tr:nth-child(even) td{background:#15110c;}
+table.partmap td.this-paper{color:var(--sanskrit);font-weight:600;}
+
+blockquote.pull{
+  margin:40px 0;padding:24px 28px;border-left:3px solid var(--accent);
+  background:linear-gradient(90deg, #1a140c, transparent);font-style:italic;font-size:18.5px;color:#ddd0b8;
+}
+blockquote.pull .attrib{display:block;text-align:right;font-style:normal;font-size:13px;color:var(--accent);margin-top:12px;letter-spacing:.05em;text-transform:uppercase;}
+
+h1.sectionhead{
+  font-family:var(--display);font-size:14px;color:var(--accent);letter-spacing:.18em;text-transform:uppercase;
+  margin:64px 0 4px;border-top:1px solid var(--rule);padding-top:36px;
+}
+h1.sectionhead + h2.sectiontitle{margin-top:6px;}
+h2.sectiontitle{font-family:var(--display);font-size:30px;line-height:1.25;color:#f4ead8;margin:0 0 28px;font-weight:600;}
+h3{font-family:var(--display);font-size:21px;color:var(--sanskrit);margin:38px 0 14px;}
+p{margin:0 0 18px;color:var(--ink);}
+.dim{color:var(--ink-dim);}
+
+.sanskrit-block{
+  text-align:center;font-size:21px;color:var(--sanskrit);line-height:1.9;margin:30px 0;padding:18px 0;
+  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+}
+.sanskrit-block .translit{display:block;font-size:15px;font-style:italic;color:var(--ink-dim);margin-top:10px;font-family:var(--serif);}
+.sanskrit-block .gloss{display:block;font-size:14.5px;color:var(--ink-faint);margin-top:8px;font-family:var(--serif);font-style:normal;}
+.cite-source{text-align:center;font-size:13px;color:var(--ink-faint);margin-top:-22px;margin-bottom:30px;letter-spacing:.04em;}
+
+.accent-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:30px 0;}
+.accent-card{background:var(--bg-card);border:1px solid var(--rule);border-radius:4px;padding:20px;}
+.accent-card .ac-sanskrit{font-family:var(--display);font-size:24px;color:var(--sanskrit);margin-bottom:4px;}
+.accent-card .ac-roman{font-size:13px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.05em;margin-bottom:10px;}
+.accent-card .ac-label{font-weight:600;color:var(--ink);font-size:15px;margin-bottom:8px;}
+.accent-card p{font-size:14.5px;color:var(--ink-dim);margin-bottom:8px;}
+.ac-tag{font-size:12.5px;color:var(--accent);font-style:italic;}
+
+table.datatable{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;}
+table.datatable th,table.datatable td{border:1px solid var(--rule);padding:10px 12px;text-align:left;vertical-align:top;}
+table.datatable th{background:#1d170f;color:var(--accent);}
+table.datatable tr:nth-child(even) td{background:#15110c;}
+table.datatable caption{text-align:left;font-size:14px;color:var(--ink-faint);margin-bottom:10px;font-style:italic;}
+
+.divider-orn{text-align:center;color:var(--accent-deep);font-size:20px;margin:46px 0;letter-spacing:.5em;}
+
+footer.papertail{text-align:center;padding:48px 24px 80px;border-top:1px solid var(--rule);margin-top:60px;}
+footer.papertail .om{font-size:24px;color:var(--accent);margin-bottom:14px;}
+footer.papertail .omtatsat{font-size:14px;color:var(--ink-faint);font-style:italic;margin-bottom:30px;}
+footer.papertail .stamp{font-size:13px;color:var(--ink-faint);line-height:1.9;}
+footer.papertail .stamp b{color:var(--ink-dim);}
+
+.footnotes{font-size:14.5px;color:var(--ink-dim);}
+.footnotes li{margin-bottom:14px;}
+.footnotes sup{color:var(--accent);}
+
+.glossterm{font-family:var(--display);color:var(--sanskrit);font-size:17px;}
+dl.glossary dt{margin-top:22px;}
+dl.glossary dd{color:var(--ink-dim);font-size:14.5px;margin:6px 0 0;}
+
+.reading-note{background:var(--bg-card);border:1px solid var(--rule);border-radius:4px;padding:20px 24px;margin:24px 0;font-size:14.5px;color:var(--ink-dim);}
+.reading-note b{color:var(--ink);}
+
+.abhinaya-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:30px 0;}
+.abhinaya-card{background:var(--bg-card);border:1px solid var(--rule);border-radius:4px;padding:18px 20px;}
+.abhinaya-card .ab-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;}
+.abhinaya-card .ab-sanskrit{font-family:var(--display);font-size:21px;color:var(--sanskrit);}
+.abhinaya-card .ab-roman{font-size:12px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.04em;}
+.abhinaya-card .ab-sub{font-size:13.5px;color:var(--accent);font-style:italic;margin-bottom:10px;}
+.abhinaya-card p{font-size:14px;color:var(--ink-dim);margin-bottom:6px;}
+
+.karana-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:24px 0;}
+.karana-cell{background:var(--bg-card);border:1px solid var(--rule);border-radius:3px;padding:14px 10px;text-align:center;}
+.karana-cell .kc-num{font-size:11px;color:var(--ink-faint);display:block;margin-bottom:4px;letter-spacing:.05em;}
+.karana-cell .kc-sanskrit{font-family:var(--display);font-size:16px;color:var(--sanskrit);display:block;margin-bottom:4px;}
+.karana-cell .kc-roman{font-size:11px;color:var(--ink-dim);font-style:italic;display:block;margin-bottom:6px;}
+.karana-cell .kc-rasa{font-size:11px;color:var(--accent);display:block;}
+
+.formula-box{
+  background:#161108;border:1px solid var(--accent-deep);border-radius:4px;padding:26px 30px;margin:30px 0;
+  text-align:center;
+}
+.formula-box .formula-main{font-family:var(--display);font-size:20px;color:var(--sanskrit);letter-spacing:.02em;margin-bottom:10px;}
+.formula-box .formula-translit{font-size:14.5px;font-style:italic;color:var(--ink-dim);}
+.formula-box .formula-note{font-size:13.5px;color:var(--ink-faint);margin-top:14px;border-top:1px solid var(--rule);padding-top:14px;}
+
+.theory-compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:28px 0;}
+.theory-card{background:var(--bg-card);border:1px solid var(--rule);border-radius:4px;padding:20px;}
+.theory-card .tc-name{font-family:var(--display);color:var(--sanskrit);font-size:17px;margin-bottom:4px;}
+.theory-card .tc-school{font-size:12px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.04em;margin-bottom:10px;}
+.theory-card p{font-size:14px;color:var(--ink-dim);}
+
+.hasta-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14.5px;}
+.hasta-table th,.hasta-table td{border:1px solid var(--rule);padding:9px 12px;text-align:left;vertical-align:top;}
+.hasta-table th{background:#1d170f;color:var(--accent);font-size:13px;text-transform:uppercase;letter-spacing:.05em;}
+.hasta-table tr:nth-child(even) td{background:#15110c;}
+.hasta-table td.hs{color:var(--sanskrit);font-family:var(--display);font-size:17px;}
+
+@media (max-width:600px){
+  body{font-size:16.5px;}
+  .title-block h1{font-size:30px;}
+  .title-block h2.subtitle{font-size:18px;}
+  h2.sectiontitle{font-size:24px;}
+  nav.toc a{margin:0 6px;display:inline-block;}
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="brand">Cultural Musings</div>
+  <div class="platform-sub">Vedic &amp; Śāstric Research Platform</div>
+  <div class="series-tag">Series B · Part Five of Twelve</div>
+  <div class="devanagari-strip">अभिनयः · आङ्गिकम् · वाचिकम् · सात्त्विकम् · आहार्यम् · करणम् · अङ्गहारः · भावनम् · सम्पूर्णाभिव्यक्तिः</div>
+
+  <nav class="toc" aria-label="This paper">
+    <a href="#series-context">Series Context</a>
+    <a href="#abstract">Abstract</a>
+    <a href="#sec-1">I. Abhinaya as Technical Doctrine</a>
+    <a href="#sec-2">II. Āṅgika-Abhinaya: The Taxonomy of the Body</a>
+    <a href="#sec-3">III. The 108 Karaṇas and Aṅgahāras</a>
+    <a href="#sec-4">IV. Hasta-Mudrā: The Language of the Hand</a>
+    <a href="#sec-5">V. Dṛṣṭi-Bheda: The Thirty-Six Glances</a>
+    <a href="#sec-6">VI. Vācika-Abhinaya: Metre, Tone, and Affective Speech</a>
+    <a href="#sec-7">VII. Sāttvika-Abhinaya: Absorption vs. Simulation</a>
+    <a href="#sec-8">VIII. Āhārya-Abhinaya: Costume, Colour, and the Rasa-Frame</a>
+    <a href="#sec-9">IX. The Actor's Own Experience: Bhāvanā and Rasāsvādana</a>
+    <a href="#sec-10">X. Classical Dance Lineages and the Nāṭyaśāstra's Survival</a>
+    <a href="#sec-11">XI. Limits and the Forward Problem</a>
+    <a href="#sec-12">XII. Forward to Part Six</a>
+    <a href="#footnotes">Footnotes</a>
+    <a href="#bibliography">Bibliography</a>
+    <a href="#glossary">Glossary</a>
+  </nav>
+
+  <nav class="allparts" aria-label="Series B — all parts">
+    <a href="https://shastrasvakpsychology.culturalmusings.com/">Part I · Vāk as the Ground of Psychological Awareness</a> ·
+    <a href="https://shastrasvakpsychology-parttwo.culturalmusings.com/">Part II · Śabda-Bheda: The Birth of Discrimination</a> ·
+    <a href="https://shastrasvakpsychology-partthree.culturalmusings.com/">Part III · Sāma Veda and the Birth of Affect</a> ·
+    <a href="https://shastrasvakpsychology-partfour.culturalmusings.com/">Part IV · Nāṭyaśāstra I: Rasa</a> ·
+    <span class="current">Part V · Nāṭyaśāstra II: Abhinaya</span> ·
+    <a href="https://shastrasvakpsychology-partsix.culturalmusings.com/">Part VI · Yoga-Śāstra: Citta-Vṛtti</a> ·
+    <a href="https://shastrasvakpsychology-partseven.culturalmusings.com/">Part VII · Proliferation I: Vyākaraṇa, Nyāya</a> ·
+    <a href="https://shastrasvakpsychology-parteight.culturalmusings.com/">Part VIII · Proliferation II: Arthaśāstra, Āyurveda</a> ·
+    <a href="https://shastrasvakpsychology-partnine.culturalmusings.com/">Part IX · Mantra-Śāstra</a> ·
+    <a href="https://shastrasvakpsychology-partten.culturalmusings.com/">Part X · Case Studies</a> ·
+    <a href="https://shastrasvakpsychology-parteleven.culturalmusings.com/">Part XI · Dharma and Adharma</a> ·
+    <a href="https://shastrasvakpsychology-parttwelve.culturalmusings.com/">Part XII · Pratiprasava</a>
+  </nav>
+</header>
+
+<main>
+
+  <div class="title-block">
+    <div class="kicker">Series B · Part V of XII · White Paper</div>
+    <h1>Nāṭyaśāstra II: Abhinaya and Embodied Expression</h1>
+    <h2 class="subtitle">The Four-fold Technique of Dramatic Representation — Āṅgika, Vācika, Sāttvika, and Āhārya as the Complete Apparatus of Rasa-Production in the Body of the Trained Performer</h2>
+    <div class="meta-grid">
+      <span><b>Series</b> B · Part V of XII</span>
+      <span><b>Vāk Level</b> Vaikharī fully embodied — word, tone, gesture, and image in trained synthesis</span>
+      <span><b>Format</b> White Paper · 72 Pages</span>
+      <span><b>Predecessor</b> Series B · Part IV — Nāṭyaśāstra I: Rasa and the Architecture of Emotion</span>
+    </div>
+  </div>
+
+  <div class="ornament">↗</div>
+
+  <section id="series-context" class="context-box">
+    <h3>Where Part Five Stands in the Series</h3>
+    <p>Part Four closed by specifying three unresolved limits in Abhinavagupta's synthesis of rasa-theory: the question of the actor's own experiential status during successful sāttvika-abhinaya; the fine-grained mechanism by which a dramatic performance's vibhāva-anubhāva configuration actually triggers the manifestation of a latent citta-saṃskāra; and the untheorised relationship between rasa-theory's individually-pitched account of rasāsvādana and the evidently collective, co-present character of actual theatrical experience. Part Five exists because all three of these limits are resolvable — or at minimum substantially clarifiable — not at the level of further philosophical commentary on Bharata's sūtra, but at the level of the concrete, technically specified, embodied practice of abhinaya: the disciplined, trained production of the outward registers (āṅgika, vācika, sāttvika, āhārya) through which an internal bhāva achieves the degree and quality of anubhāva-specification necessary for rasa-manifestation in a qualified sahṛdaya.</p>
+
+    <p>The distinction that organises this paper's relationship to its predecessor is the distinction between theory and technique. Part Four was, at its core, a philosophical paper: it examined what rasa is, how it arises, what its relationship to ordinary emotion is, who is capable of experiencing it, and why the tradition's successive theoretical accounts converged on Abhinavagupta's manifestation-theory. Part Five is, at its core, a technical paper — in the precise sense in which the Nāṭyaśāstra itself is substantially a technical manual, specifying in chapters of extraordinary minuteness exactly how the body must be trained, positioned, moved, and coordinated to produce the anubhāvas (consequent-expressions) through which the eight rasas and their sthāyibhāvas become perceptible to an audience. The Nāṭyaśāstra's Chapters VIII through XXIII — covering bodily movement from head to foot, glance-types, hand-gestures, gait-patterns, and their rasa-appropriate deployment — constitute the world's earliest and most detailed technical manual of performed emotional expression, and this paper's task is to reconstruct that manual's logic, its taxonomy, and its implicit theory of the relationship between trained bodily technique and genuine affective experience, with a depth and specificity exceeding both Part Four's treatment of abhinaya in its Section V and any summary account available in the secondary literature this series has drawn upon.</p>
+
+    <h4>The Handoff Points from Part Four</h4>
+    <p>Three specific handoff points determine this paper's structure. First, Part Four's Section 5.1 introduced the four-fold classification of abhinaya — āṅgika, vācika, sāttvika, āhārya — as the technical apparatus for anubhāva-production, but deferred their detailed, technique-level analysis to the present paper. Second, Part Four's Section 5.3 identified the tension within sāttvika-abhinaya between genuine absorption (bhāvanā) and external simulation as "the Nāṭyaśāstra's sharpest internal tension" without resolving it; the resolution, this paper argues, becomes available only when the specific technique of trained imaginative identification — bhāvanā in its dramaturgical sense — is examined in enough technical detail to distinguish it from mere mechanical mimicry. Third, Part Four's Section 11.1 flagged the actor's own rasāsvādana-status as an open question requiring "technique-level considerations about the actor's training"; Section IX of the present paper addresses this directly, arguing for a specific and defensible answer on the basis of the Nāṭyaśāstra's own account of the relationship between the actor's discipline and the spectator's experience.</p>
+
+    <table class="partmap">
+      <tr><th>Part</th><th>Psychological Stage</th><th>Focus</th></tr>
+      <tr><td>I</td><td>Pre-differentiated awareness</td><td>Vāk as the Ground of Psychological Awareness</td></tr>
+      <tr><td>II</td><td>Differentiation / discernment</td><td>Śabda-Bheda: The Birth of Discrimination</td></tr>
+      <tr><td>III</td><td>Feeling-toned cognition</td><td>Sāma Veda and the Birth of Affect</td></tr>
+      <tr><td>IV</td><td>Aesthetic embodiment</td><td>Nāṭyaśāstra I: Rasa and the Architecture of Emotion</td></tr>
+      <tr><td class="this-paper">V</td><td class="this-paper">Somatic cognition</td><td class="this-paper">This Paper — Nāṭyaśāstra II: Abhinaya and Embodied Expression</td></tr>
+      <tr><td>VI</td><td>Self-regulation / will</td><td>Yoga-Śāstra: Citta-Vṛtti and Disciplined Attention</td></tr>
+      <tr><td>VII</td><td>Specialised cognition</td><td>Proliferation of Śāstra I: Vyākaraṇa, Nyāya</td></tr>
+      <tr><td>VIII</td><td>Social/embodied extension</td><td>Proliferation of Śāstra II: Arthaśāstra, Āyurveda</td></tr>
+      <tr><td>IX</td><td>Recursive self-application</td><td>Mantra-Śāstra: Vāk Returning as Sound-Technology</td></tr>
+      <tr><td>X</td><td>Applied/historical synthesis</td><td>Case Studies in Śabda-to-Śāstra Transmission</td></tr>
+      <tr><td>XI</td><td>Ethical-metaphysical synthesis</td><td>Dharma and Adharma: The Convergent Psychology of Order</td></tr>
+      <tr><td>XII</td><td>Closing return</td><td>Pratiprasava: Vāk's Return and the Handoff Beyond</td></tr>
+    </table>
+  </section>
+
+  <div class="ornament">✦</div>
+
+  <section id="abstract">
+    <h2 class="sectiontitle" style="font-size:24px;">Abstract</h2>
+    <p>This paper develops, across twelve sections at a depth exceeding Part Four, a full technical and philosophical reconstruction of the Nāṭyaśāstra's theory and practice of abhinaya — the four-fold apparatus of dramatic representation — as the embodied, trained dimension of the rasa-producing synthesis Part Four reconstructed at the conceptual level. First, the paper establishes abhinaya's position within the Nāṭyaśāstra's overall architecture, distinguishing its technical chapters (VIII through XXIII) from the philosophical chapter (VI, the rasādhyāya) Part Four examined, and specifying the relationship between technique and philosophy that makes the present paper's more granular focus a continuation rather than a repetition. Second, the paper reconstructs āṅgika-abhinaya in full — the bodily register of dramatic representation — treating the śiro-bhedas (thirteen head-movements), the grivā-bhedas (nine neck-movements), the dṛṣṭi-bhedas (thirty-six glance-types, examined individually with their rasa-assignments in Section V), and the general organisation of major, minor, and accessory limb-movements according to the Nāṭyaśāstra's own six-fold classification (aṅga, upāṅga, and pratyaṅga). Third, the paper examines the 108 karaṇas — the fundamental units of combined hand-and-foot movement that constitute the Nāṭyaśāstra's most technically elaborate contribution to the grammar of bodily expression — together with the principle of their combination into aṅgahāras (sequences of karaṇas) and the rasa-specific deployment those combinations support. Fourth, the paper provides a sustained analysis of hasta-mudrā, the hand-gesture vocabulary, distinguishing the twenty-four asamyuta-hastas (single-hand gestures) from the thirteen saṃyuta-hastas (combined-hand gestures) and examining in detail both the semiotic logic by which each hasta is assigned its meanings and the rasa-appropriate contexts the tradition specifies for each. Fifth, the paper develops a full account of the thirty-six dṛṣṭi-bhedas with their eight rasa-assignments and thirty-six differentiated glance-descriptions, arguing for the dṛṣṭi-system's centrality within āṅgika-abhinaya as the register most directly continuous with Part Three's analysis of pitch-as-affective-signal. Sixth, the paper examines vācika-abhinaya — the verbal register — with specific attention to the prosodic, tonal, and alaṅkāric dimensions of dramatic speech as rasa-producing vehicles, drawing the explicit connection to Part Three's account of svaras and Part Two's account of phonemic precision. Seventh, the paper develops the central unresolved problem of sāttvika-abhinaya — the tension between genuine affective absorption (bhāvanā) and external mechanical simulation — to its fullest possible resolution, arguing that the tradition's own technical vocabulary of bhāvanā names a specific cognitive-imaginative practice that occupies a genuine intermediate position between deliberate volitional control and wholly involuntary response, and that this intermediate position is what makes skilled sāttvika-abhinaya possible without being either fraudulent simulation or uncontrolled personal emotion. Eighth, the paper examines āhārya-abhinaya — costume, makeup, ornamentation, and stage-properties — as a systematised chromatic and iconographic code whose rasa-appropriate deployment primes the spectator's categorical perception (in the sense established through Parts Two and Four) before the performer's āṅgika and sāttvika registers begin their work. Ninth, the paper addresses directly the question Part Four's Section 11.1 left open: whether the actor undergoes rasāsvādana in the same sense the sahṛdaya-spectator does, developing the position that the actor's experience, during successful bhāvanā-grounded sāttvika-abhinaya, constitutes a structurally distinct but equally genuine form of rasa-contact — one that approaches rasāsvādana from the production-side rather than the reception-side, and that has important implications for the theory of skilled embodied practice this series will develop further in Part Six. Tenth, the paper examines the principal classical dance lineages — Bharatanāṭyam, Odissi, Mohinīyāṭṭam, Kūḍiyāṭṭam — as living transmissions of the Nāṭyaśāstra's abhinaya-system, treating each tradition's specific handling of the karaṇa-vocabulary, the dṛṣṭi-bhedas, and the sāttvika-abhinaya problematic as a distinct interpretive response to the same foundational technical inheritance. Eleventh, the paper specifies three limits in even the most complete technical account of abhinaya, preparing the ground for Part Six's engagement with Yoga-śāstra's theory of citta-vṛtti as the deeper disciplinary framework within which abhinaya's technique-versus-absorption problem finds its most complete resolution. Twelfth, the paper executes the handoff to Part Six.</p>
+
+    <div class="reading-note">
+      <b>Reading Note</b> — This paper presupposes Part Four's full reconstruction of rasa-theory, including the vibhāva-anubhāva-vyabhicāribhāva apparatus (Sections II–IV of Part Four), Abhinavagupta's sādhāraṇīkaraṇa-synthesis (Part Four Section VII), the sahṛdaya-concept (Part Four Section VIII), and the three limits identified in Part Four Section XI. Readers approaching without that background should engage Part Four's Sections II, V, VII, VIII, and XI before proceeding. The technical vocabulary of this paper — śiro-bheda, dṛṣṭi-bheda, hasta-mudrā, karaṇa, aṅgahāra — is predominantly introduced in the relevant sections below rather than presupposed from Part Four; but the philosophical framework within which that vocabulary operates, particularly the manifestation-theory of rasa-production and the sahṛdaya-concept, is Part Four's contribution and is here applied rather than re-established.
+    </div>
+  </section>
+
+  <h1 class="sectionhead" id="sec-1">I.</h1>
+  <h2 class="sectiontitle">Abhinaya as Technical Doctrine: Position within the Nāṭyaśāstra's Architecture</h2>
+
+  <h3>1.1 The Text's Own Organisation: Philosophy and Technique</h3>
+  <p>The Nāṭyaśāstra as a received text is not a philosophically uniform composition. Its thirty-six chapters (in the most widely accepted recension) divide, at the broadest level of organisation, into two recognisably distinct kinds of writing: philosophical and definitional writing, concentrated most densely in Chapter VI (the rasādhyāya that Part Four examined) but present also in the framing chapters on the origin-narrative (I) and the theory of dramatic types (XVII–XXII); and technical prescriptive writing, which constitutes the bulk of the text and which specifies with procedural precision — often at the level of individual body-parts, individual syllables, individual colour-combinations — exactly how a dramatic performance must be constructed, executed, and evaluated to achieve its rasa-producing purpose. The distinction matters because the secondary literature on rasa-theory has, historically, paid disproportionate attention to Chapter VI's philosophical content at the expense of the technical chapters' procedural content, producing accounts of what rasa is and how it arises in the spectator that float free of any account of what a performer must specifically do, with their specific body and voice, to occasion that arising.</p>
+
+  <p>This paper reverses that emphasis. Not because the philosophical account is unimportant — Part Four established it fully, and the present paper presupposes it throughout — but because the technical account is what makes the philosophical account not merely plausible but practically operative. Abhinavagupta's sādhāraṇīkaraṇa-theory (Part Four Section VII) establishes that rasa-manifestation requires a vibhāva-anubhāva configuration of sufficient specificity and vividness to precipitate the latent saṃskāra's actualisation in the sahṛdaya's citta; but what "sufficient specificity and vividness" means in practice — what the performer must actually do to achieve it — is the Nāṭyaśāstra's technical chapters' subject, not Chapter VI's. The philosophical and technical accounts are not independent; they are, on the view this paper defends, two aspects of a single integrated doctrine of performance, whose integration the tradition itself always presupposed but whose explicit theoretical articulation it largely left implicit.</p>
+
+  <h3>1.2 The Word Abhinaya: Etymology and Technical Scope</h3>
+  <p>The term abhinaya derives from abhi + ni + √i, "to carry or lead toward" — a compound directional verb whose semantic content is doing substantive theoretical work: abhinaya is not primarily "expression" in a passive or merely symptomatic sense (the way a blush "expresses" embarrassment without any technical training or intentional direction) but "leading-toward," the active, trained, directional communication of a bhāva's content from the performer toward the spectator, through the specific channels and in the specific forms the text's technical chapters specify. The four-fold classification — āṅgika, vācika, sāttvika, āhārya — marks four distinct channels through which this leading-toward operates, and the Nāṭyaśāstra's technical chapters are, in the most direct sense, manuals for the training and deployment of each channel with the precision a rasa-producing performance requires.</p>
+
+  <p>Two further terminological distinctions the Nāṭyaśāstra draws in its early chapters bear directly on how abhinaya is to be understood in relation to the rasa-theory Part Four established. The text distinguishes lokadharmī abhinaya — representation that follows the conventions of everyday, observed worldly behaviour — from nāṭyadharmī abhinaya — representation that follows the heightened, stylised, technically regulated conventions of dramatic performance specifically. This is not a distinction between realistic and unrealistic representation in the modern sense; both lokadharmī and nāṭyadharmī modes are recognisable as representations of human behaviour to an audience familiar with the conventions governing each. It is rather a distinction between two modes of anubhāva-production: one (lokadharmī) that draws on the spectator's pre-existing, extra-theatrical familiarity with how people ordinarily look when they feel certain things, and one (nāṭyadharmī) that draws on a more refined, technically codified vocabulary of expression whose recognisability depends on a tradition of shared training and shared spectatorship. The classical dance traditions examined in Section X operate almost exclusively in the nāṭyadharmī register, and their interpretive divergences from each other are substantially divergences in how they articulate and transmit this codified vocabulary across generations of performers and spectators.</p>
+
+  <h3>1.3 The Sāmagrī Ideal: Complete Coordinated Presentation</h3>
+  <p>The concept governing the four abhinayas' joint operation — the standard against which a performance is evaluated not register by register but as a unified whole — is sāmagrī, literally "complete assembly" or "totality of means." A rasa-producing performance achieves sāmagrī when its āṅgika, vācika, sāttvika, and āhārya registers are not merely simultaneously present but mutually reinforcing and mutually consistent: when the gesture specified by the āṅgika register, the tonal colour specified by the vācika register, the involuntary response manifested by the sāttvika register, and the chromatic-iconographic frame supplied by the āhārya register all converge on the same bhāva, at the same degree of intensity, with the same rasa-orientation. The failure modes the Nāṭyaśāstra catalogues in its performance-evaluation chapters (and that the later tradition of nāṭya-criticism elaborated in considerable detail) are correspondingly failures of sāmagrī: a gesture (āṅgika) that signals rati while the vocal colour (vācika) signals karuṇa; a sāttvika response (svarabheda, the voice-breaking) that exceeds the scene's intended rasa-intensity; an āhārya choice (a costume-colour associated with raudra) deployed in a scene whose governing sthāyibhāva is bhaya. These internal inconsistencies disrupt the vibhāva-anubhāva configuration's coherence and thereby impede the sādhāraṇīkaraṇa-mechanism Part Four's Section 7.3 established as rasa-manifestation's operative process.</p>
+
+  <div class="divider-orn">❖ ❖ ❖</div>
+
+  <h1 class="sectionhead" id="sec-2">II.</h1>
+  <h2 class="sectiontitle">Āṅgika-Abhinaya: The Taxonomy of the Body</h2>
+
+  <h3>2.1 The Six-fold Classification of Bodily Elements</h3>
+  <p>The Nāṭyaśāstra's organisation of bodily expression proceeds through a hierarchical classification that divides the performing body into three tiers of structural and expressive significance. The aṅgas — the major limbs — are six: the head (śiras), the hands (hasta), the chest (uras), the sides (pārśva), the waist (kaṭi), and the feet (pāda). The upāṅgas — the minor limbs, subordinate members of the major limbs — are six as well: the eyes (nayana), the eyebrows (bhrū), the nose (nāsā), the lower lip (adhara), the cheeks (kapolapuṭa), and the chin (cibuka). The pratyaṅgas — the accessory or joint-members — are six again: the neck (skandha), the upper arms (bāhu), the forearms (prastha), the belly (udara), the thighs (ūru), and the shins (jaṅghā). This three-tier eighteen-element taxonomy is not arbitrary anatomical enumeration; it reflects the tradition's attentiveness to the relative expressive capacity of different body regions — the upāṅgas of the face, and particularly the nayana and bhrū, are consistently treated as the most expressive elements within the āṅgika register, since the face is both the body-part most naturally attended to by a spectator and the body-part whose movements most densely encode affective information — and its hierarchical structure (aṅga governing upāṅga, upāṅga specifying within aṅga's general orientation) mirrors the hierarchical structure of the rasa-system itself, where sthāyibhāva governs vyabhicāribhāva, and vyabhicāribhāva specifies within sthāyibhāva's general orientation.</p>
+
+  <h3>2.2 Śiro-Bheda: The Thirteen Head-Movements</h3>
+  <p>The Nāṭyaśāstra's Chapter VIII opens its detailed āṅgika-abhinaya specification with the head, and the thirteen named śiro-bhedas (head-movement-types) immediately reveal the grain of specificity the tradition achieves throughout: these are not descriptions of head-movement in terms of cardinal directions (forward, backward, sideward) but named configurations, each carrying a defined set of rasa-associations, conventional meanings, and dramaturgical contexts for appropriate deployment. The thirteen are: sama (level, natural), udvāhita (raised), ādhomukha (face downcast), ālolita (rolling freely in a circular motion), dhuta (shaken sideways, as in negation), kampita (trembling, vibrating), parāvṛtta (turned away), utkṣipta (tilted or jerked upward), parivāhita (moving in a gentle arc side to side), vinivṛtta (turned back sharply), pārśvajña (oriented toward one side with specific intention), harita (moving with a quick, startled turn), and parivartita (revolving slowly).</p>
+
+  <p>Each of these is assigned, in the Nāṭyaśāstra's own specification and in the elaborations of the āṅgika-abhinaya handbooks the later tradition compiled for specific dance lineages (the Abhinayadarpaṇa, traditionally attributed to Nandikeśvara, is the most widely studied; the Nṛttaratnāvalī and Saṅgīta-ratnākara expand the system further), a detailed set of contexts: which rasa or rasas the movement supports, which dramatic situations call for it, which combinations with eye and hand movements are mandatory or prohibited. The dhuta (sideways-shaking negation) supports both bhayānaka (fearful shrinking) and hāsya (comic refusal), the same head-movement taking on different rasa-values depending on which dṛṣṭi-bheda (Section V) accompanies it — a point that establishes, already at this basic level, the principle governing the entire āṅgika-system: no individual element carries its rasa-assignment in isolation; every element's expressive meaning is determined by its configuration with the other simultaneously activated elements across all three tiers of the bodily taxonomy.</p>
+
+  <h3>2.3 Grivā-Bheda: The Nine Neck-Movements</h3>
+  <p>The nine grivā-bhedas, neck-movement types, form a second layer of specification within the head's expressive domain: where śiro-bhedas govern the head's general orientation in space, grivā-bhedas govern the neck's own articulated movement independently of and in coordination with the head's positioning. The nine are: sundari (beautiful arching, associated with śṛṅgāra), tiraścīnā (oblique, the neck moving at a diagonal — associated with adbhuta and the gaze of a bird attending to a distant object), parivartitā (revolving), prakampitā (trembling), unkitā (raised and carried forward, as in assertion or challenge — associated with vīra and raudra), ālolita (swaying), nṛttakārī (the neck-movement appropriate to the pure, non-representational dance-form nṛtta, where expressive intention is secondary to rhythmic-aesthetic shape), uttānā (extended upward), and valitā (bent or inclined). The grivā-bhedas' individual rasa-assignments demonstrate the system's capacity for fine-grained discrimination: the difference between sundari's graceful śṛṅgāra-appropriate arching and unkitā's forward-assertive vīra-appropriate extension is a difference in the neck's expressive posture that a trained spectator familiar with the nāṭyadharmī code can read as distinctly as the difference between two phonemes in a language they know well — an observation that carries forward, explicitly, Part Two's account of bheda as the operation that transforms a continuous physical variation into a discrete, meaning-bearing distinction.</p>
+
+  <h3>2.4 The Remaining Aṅga-Movements: Chest, Sides, Waist, Feet</h3>
+  <p>The remaining four major-limb categories — uras (chest), pārśva (sides), kaṭi (waist), and pāda (feet) — receive extended treatment in the Nāṭyaśāstra's Chapters IX through XII, and this paper's account, while necessarily selective given the total volume of specification these chapters contain, attends to the features most theoretically significant for the paper's central argument. The pāda-bhedas (foot-movements and their combinations) are among the most elaborate: the Nāṭyaśāstra distinguishes not only the standing positions (sthānaka), of which sixteen varieties are specified, but the cāri movements (basic foot-movement patterns, thirty-two of which are catalogued), which are the building-blocks from which the karaṇas (Section III below) are constructed. The sthānakas carry rasa-assignments of particular cultural depth: the samapāda (feet together, even standing) is the neutral position from which transitions to all other rasa-appropriate stances begin; the vaiśākha (feet spread approximately two feet apart, knees slightly bent) is the heroic stance associated with vīra and raudra contexts; the maṇḍala (the wide, deeply bent-kneed stance) is associated with both martial and devotional contexts depending on the accompanying upper-body configuration — a dual assignment that already points toward the classical dance traditions' elaborate development of the devotional rasa-context the Nāṭyaśāstra does not, in its own technical chapters, fully theorise.</p>
+
+  <div class="abhinaya-grid">
+    <div class="abhinaya-card">
+      <div class="ab-head"><span class="ab-sanskrit">आङ्गिकम्</span><span class="ab-roman">Āṅgika</span></div>
+      <div class="ab-sub">Bodily Register</div>
+      <p>Head, neck, hands, chest, sides, waist, feet — the complete grammar of expressive posture and movement. Subdivided into aṅga, upāṅga, and pratyaṅga, covering all body-regions with named movement-types and rasa-assignments.</p>
+    </div>
+    <div class="abhinaya-card">
+      <div class="ab-head"><span class="ab-sanskrit">वाचिकम्</span><span class="ab-roman">Vācika</span></div>
+      <div class="ab-sub">Verbal Register</div>
+      <p>Metre, tonal colour, pacing, alaṅkāra-deployment, the ten daśarūpaka dramatic-types — the complete grammar of performed speech as rasa-vehicle, continuous with Part Two's phonemic and Part Three's tonal analysis.</p>
+    </div>
+    <div class="abhinaya-card">
+      <div class="ab-head"><span class="ab-sanskrit">सात्त्विकम्</span><span class="ab-roman">Sāttvika</span></div>
+      <div class="ab-sub">Psychophysiological Register</div>
+      <p>The eight involuntary responses (stambha through pralaya) produced through bhāvanā — the central problematic of this paper: how trained imaginative absorption generates genuine involuntary responses without collapsing into either fraud or uncontrolled personal emotion.</p>
+    </div>
+    <div class="abhinaya-card">
+      <div class="ab-head"><span class="ab-sanskrit">आहार्यम्</span><span class="ab-roman">Āhārya</span></div>
+      <div class="ab-sub">Costume and External Register</div>
+      <p>Costume, makeup, ornamentation, stage-properties — the externally-supplied chromatic and iconographic frame that primes the spectator's categorical perception of the performance's rasa-orientation before the āṅgika and sāttvika registers begin their work.</p>
+    </div>
+  </div>
+
+  <div class="divider-orn">❖ ❖ ❖</div>
+
+  <h1 class="sectionhead" id="sec-3">III.</h1>
+  <h2 class="sectiontitle">The 108 Karaṇas and Aṅgahāras: The Grammar of Combined Movement</h2>
+
+  <h3>3.1 What a Karaṇa Is: Definition and Structural Logic</h3>
+  <p>The karaṇa — from √kṛ, "to make, to do," in its nominal form meaning "the doing" or "the making" — names, in the Nāṭyaśāstra's Chapter IV, a specific, simultaneously performed combination of a hand-position (hasta), a foot-position (pāda-sthāna), and a body-movement (ceṣṭā) that constitutes a fundamental unit of expressive-kinetic vocabulary analogous, in the bodily register, to the phoneme's function in the verbal register or the svara's function in the tonal register. The analogy to the phoneme is not merely rhetorical: just as a phoneme is the minimal unit of differential meaning-making within a phonological system — the smallest element whose substitution can change a word's meaning — a karaṇa is the minimal unit of differential expressive-kinetic meaning-making within the āṅgika-abhinaya system, the smallest combination whose specification carries a distinct expressive valence that its substitution by an adjacent karaṇa would alter.</p>
+
+  <p>The 108 karaṇas enumerated in Chapter IV constitute, by this logic, a complete inventory of the expressive-kinetic phonemes available within the nāṭyadharmī abhinaya system — a claim the tradition effectively makes by treating the number 108 as exhaustive and canonical (with the same force of canonical completeness that the seven svaras' enumeration carries in the tonal system) rather than as a convenient sample from a larger, open-ended set. The number 108's cosmological resonance in the Indian tradition (it appears in the enumeration of the names of deities, in the mālā's bead-count, in multiple systems of bodily mapping) is not incidental to its selection here; the choice of 108 as the karaṇa-count participates in a wider symbolic economy in which completeness of a system is marked by a number whose cosmological associations already connote totality.</p>
+
+  <h3>3.2 The 108 Karaṇas: A Representative Selection with Rasa-Assignments</h3>
+  <p>Given the impossibility of treating all 108 karaṇas with individual technical specificity within a single paper's scope, this section develops a representative selection chosen to illustrate the range of the system's expressive differentiation, the variety of rasa-assignments across that range, and the principle by which a single karaṇa's specific bodily configuration determines its rasa-appropriateness.</p>
+
+  <div class="karana-grid">
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 1</span>
+      <span class="kc-sanskrit">तलसंस्पन्दित</span>
+      <span class="kc-roman">Talasamspandita</span>
+      <span class="kc-rasa">Śṛṅgāra, Hāsya</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 3</span>
+      <span class="kc-sanskrit">अपविद्ध</span>
+      <span class="kc-roman">Apaviddha</span>
+      <span class="kc-rasa">Vīra, Raudra</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 7</span>
+      <span class="kc-sanskrit">स्वस्तिक</span>
+      <span class="kc-roman">Svastika</span>
+      <span class="kc-rasa">Śānta, Adbhuta</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 14</span>
+      <span class="kc-sanskrit">मटल्ली</span>
+      <span class="kc-roman">Maṭallī</span>
+      <span class="kc-rasa">Bhayānaka</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 22</span>
+      <span class="kc-sanskrit">आक्षिप्त</span>
+      <span class="kc-roman">Ākṣipta</span>
+      <span class="kc-rasa">Raudra, Vīra</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 30</span>
+      <span class="kc-sanskrit">निकुट्टक</span>
+      <span class="kc-roman">Nikuṭṭaka</span>
+      <span class="kc-rasa">Hāsya, Śṛṅgāra</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 44</span>
+      <span class="kc-sanskrit">करिहस्त</span>
+      <span class="kc-roman">Karihasta</span>
+      <span class="kc-rasa">Vīra, Karuṇa</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 55</span>
+      <span class="kc-sanskrit">भुजङ्गत्रस्त</span>
+      <span class="kc-roman">Bhujaṅgatrasta</span>
+      <span class="kc-rasa">Bhayānaka, Bībhatsa</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 67</span>
+      <span class="kc-sanskrit">हरिणप्लुत</span>
+      <span class="kc-roman">Hariṇapluta</span>
+      <span class="kc-rasa">Adbhuta, Bhayānaka</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 79</span>
+      <span class="kc-sanskrit">नितम्ब</span>
+      <span class="kc-roman">Nitamba</span>
+      <span class="kc-rasa">Śṛṅgāra</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 88</span>
+      <span class="kc-sanskrit">शकटास्य</span>
+      <span class="kc-roman">Śakaṭāsya</span>
+      <span class="kc-rasa">Hāsya, Bībhatsa</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 97</span>
+      <span class="kc-sanskrit">व्यंसित</span>
+      <span class="kc-roman">Vyaṃsita</span>
+      <span class="kc-rasa">Karuṇa, Śānta</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 104</span>
+      <span class="kc-sanskrit">ललित</span>
+      <span class="kc-roman">Lalita</span>
+      <span class="kc-rasa">Śṛṅgāra, Śānta</span>
+    </div>
+    <div class="karana-cell">
+      <span class="kc-num">Karaṇa 108</span>
+      <span class="kc-sanskrit">उद्वृत्त</span>
+      <span class="kc-roman">Udvṛtta</span>
+      <span class="kc-rasa">Raudra, Vīra</span>
+    </div>
+  </div>
+
+  <h3>3.3 Aṅgahāra: Sequences of Karaṇas and the Logic of Compositional Syntax</h3>
+  <p>If karaṇas are the phonemes of the āṅgika-abhinaya system, aṅgahāras are its words or phrases: composed sequences of karaṇas whose specific ordering, timing, and transitional passages constitute grammatically complete expressive-kinetic utterances larger than any single karaṇa can constitute. The Nāṭyaśāstra identifies thirty-two aṅgahāras, each composed of a specified sequence of between two and seven karaṇas, and specifies for each sequence the rasa or rasas it most effectively supports, the dramatic contexts (types of scene, emotional turning-points, climactic moments) in which it is most appropriately deployed, and the technical requirements (strength, flexibility, timing-precision) its execution demands of the performer. The compositional principle governing aṅgahāra-construction is not merely aggregative (not simply "karaṇa A followed by karaṇa B followed by karaṇa C") but syntactically structured: the transitional movements between constituent karaṇas are as expressively significant as the karaṇas themselves, and a well-constructed aṅgahāra creates, through its internal sequencing, a kinetic arc with a discernible beginning-orientation, developmental progression, and resolving closure analogous (and, this paper argues, not merely analogous but structurally homologous) to the bhāva-arc of a complete dramatic scene: initial vibhāva-establishment, developing vyabhicāribhāva-modulation, anubhāva-intensification, and final resolution or transition.</p>
+
+  <h3>3.4 Karaṇas in the Living Traditions: The Cidambaram Evidence</h3>
+  <p>The 108 karaṇas achieve their most celebrated material embodiment in the sculptural programme of the Naṭarāja shrine at Chidambaram (Tamil Nadu), where a sequence of karaṇa-figures carved in stone along the gopura-walls constitutes a three-dimensional realisation of the Nāṭyaśāstra's Chapter IV specification — one of the most remarkable instances, in any cultural tradition, of a theoretical technical text being translated directly into a permanent, life-size visual reference for practitioners. The Chidambaram karaṇa-sculptures have been the subject of sustained scholarly study (V. Raghavan's foundational analysis, Kapila Vatsyayan's extensive comparative work with the sculptural-textual correspondences, Leela Samson and others in the performance-reconstruction tradition) and are among the primary resources through which the classical Bharatanāṭyam lineage has reconstructed and extended its practical knowledge of karaṇa-execution — a point of direct relevance to Section X's treatment of the living traditions and flagged here to establish the continuity between textual specification, sculptural embodiment, and live performance-practice that characterises the Nāṭyaśāstra's survival across two millennia.</p>
+
+  <div class="divider-orn">❖ ❖ ❖</div>
+
+  <h1 class="sectionhead" id="sec-4">IV.</h1>
+  <h2 class="sectiontitle">Hasta-Mudrā: The Language of the Hand</h2>
+
+  <h3>4.1 The Hand as the Body's Most Expressive Instrument</h3>
+  <p>Within the āṅgika-abhinaya system, the hasta — hand-gesture or hand-seal — occupies a position of expressive primacy that the Nāṭyaśāstra's own organisation reflects: Chapter IX, the hasta-chapter, is among the longest and most elaborately specified of the text's technical chapters, covering twenty-four asamyuta-hastas (single-hand gestures), thirteen saṃyuta-hastas (combined-hand or two-hand gestures), and an extensive supplementary set of hasta-combinations for specific contextual meanings. The tradition's rationale for this primacy is both functional and philosophical: the human hand possesses a range of fine-motor articulation unmatched by any other body-part (fingers independently movable into dozens of named positions, wrist capable of rotation and flexion in multiple planes, elbow and shoulder providing a further two-dimensional space in which the hand's formed position can be dynamically positioned relative to the body's axis), and this fine-motor range makes the hand uniquely suited to carrying both a general affective-tonal signal (the overall gestural shape signalling a rasa-orientation) and specific semantic content (particular hasta-combinations conventionally assigned to particular meanings: the word "moon," the word "lotus," a specific deity's name, a specific character's identifying gesture or mudrā).</p>
+
+  <h3>4.2 The Twenty-Four Asamyuta-Hastas</h3>
+  <p>The twenty-four single-hand gestures carry, in the Nāṭyaśāstra's specification and the Abhinayadarpaṇa's elaboration, both rasa-appropriate tonal values and extensive inventories of specific conventional meanings. This paper treats the asamyuta-hastas individually, specifying for each its name, its physical formation, its primary rasa-association, and a representative sampling of its conventional semantic assignments.</p>
+
+  <table class="hasta-table">
+    <caption>The Twenty-Four Asamyuta-Hastas: Primary Formations and Rasa-Associations</caption>
+    <tr>
+      <th>Hasta</th>
+      <th>Sanskrit</th>
+      <th>Formation</th>
+      <th>Primary Rasa</th>
+      <th>Representative Meanings</th>
+    </tr>
+    <tr>
+      <td>Patāka</td>
+      <td class="hs">पताक</td>
+      <td>Four fingers extended, thumb bent across palm</td>
+      <td>Multiple — the most versatile hasta; rasa determined by context</td>
+      <td>Forest, sea, night, cloud, river, denial, sky, a street, royal command, oath-taking</td>
+    </tr>
+    <tr>
+      <td>Tripatāka</td>
+      <td class="hs">त्रिपताक</td>
+      <td>Ring finger bent, others as patāka</td>
+      <td>Vīra, Śṛṅgāra</td>
+      <td>Crown, flame, tree-branch, arrow, the number three, lighting a lamp</td>
+    </tr>
+    <tr>
+      <td>Ardhapatāka</td>
+      <td class="hs">अर्धपताक</td>
+      <td>Index and middle extended, ring and little bent</td>
+      <td>Vīra, Raudra</td>
+      <td>Knife, leaves, turret of a fort, scissors, a pair, male bird</td>
+    </tr>
+    <tr>
+      <td>Kartarīmukha</td>
+      <td class="hs">कर्तरीमुख</td>
+      <td>Index and middle spread apart, others folded</td>
+      <td>Śṛṅgāra, Karuṇa</td>
+      <td>Separation, deer, crooked, discord, lightning, eyebrows, lover's quarrel</td>
+    </tr>
+    <tr>
+      <td>Mayūra</td>
+      <td class="hs">मयूर</td>
+      <td>Thumb and index touching at tips, others spread</td>
+      <td>Śṛṅgāra, Adbhuta</td>
+      <td>Peacock's neck, vomiting, wiping tears, sprinkling water in ritual, anointing</td>
+    </tr>
+    <tr>
+      <td>Ardhacandra</td>
+      <td class="hs">अर्धचन्द्र</td>
+      <td>Thumb extended fully, fingers spread</td>
+      <td>Karuṇa, Śānta</td>
+      <td>The moon, prayer, greeting, arrest-movement, touching the neck or waist</td>
+    </tr>
+    <tr>
+      <td>Arāla</td>
+      <td class="hs">अराल</td>
+      <td>Index bent back, thumb extended, others straight</td>
+      <td>Bhayānaka, Bībhatsa</td>
+      <td>Drinking nectar or poison, the god Kāma, courage in the face of danger</td>
+    </tr>
+    <tr>
+      <td>Śukatuṇḍa</td>
+      <td class="hs">शुकतुण्ड</td>
+      <td>Index finger slightly bent, tip pointing forward</td>
+      <td>Vīra, Raudra</td>
+      <td>Striking, piercing, a parrot's beak, pointing to a distant object</td>
+    </tr>
+    <tr>
+      <td>Muṣṭi</td>
+      <td class="hs">मुष्टि</td>
+      <td>All fingers folded into the palm, thumb resting on fingers</td>
+      <td>Raudra, Vīra</td>
+      <td>Firmly holding, wrestling, heroic action, holding hair, determination</td>
+    </tr>
+    <tr>
+      <td>Śikhara</td>
+      <td class="hs">शिखर</td>
+      <td>All fingers folded, thumb erect</td>
+      <td>Śṛṅgāra, Vīra</td>
+      <td>Husband, bow, pillar, a tooth, questioning, lips, a silent affirmation</td>
+    </tr>
+    <tr>
+      <td>Kapittha</td>
+      <td class="hs">कपित्थ</td>
+      <td>Thumb pressing ring and little fingers, index and middle curved</td>
+      <td>Śṛṅgāra</td>
+      <td>Holding a lamp, a churning stick, Lakṣmī and Sarasvatī</td>
+    </tr>
+    <tr>
+      <td>Kaṭakāmukha</td>
+      <td class="hs">कटकामुख</td>
+      <td>Index and thumb forming a ring, middle slightly bent</td>
+      <td>Śṛṅgāra, Śānta</td>
+      <td>Stringing a garland, pulling a bowstring, gathering flowers, collecting</td>
+    </tr>
+    <tr>
+      <td>Sūcī</td>
+      <td class="hs">सूची</td>
+      <td>Index fully extended and pointed, others folded</td>
+      <td>Multiple — context determines</td>
+      <td>One, the number one, pointing, thread, a needle, accusing or indicating</td>
+    </tr>
+    <tr>
+      <td>Candrakala</td>
+      <td class="hs">चन्द्रकला</td>
+      <td>All fingers loosely curved upward, wrist level</td>
+      <td>Śṛṅgāra, Karuṇa</td>
+      <td>The crescent moon, a young woman, a lamp's flame, earring, braid</td>
+    </tr>
+    <tr>
+      <td>Padmakośa</td>
+      <td class="hs">पद्मकोश</td>
+      <td>All fingers spread and curving outward like a lotus bud</td>
+      <td>Adbhuta, Śṛṅgāra</td>
+      <td>A lotus flower, an apple, a round fruit, a large object of wonder</td>
+    </tr>
+    <tr>
+      <td>Sarpaśiras</td>
+      <td class="hs">सर्पशिरस्</td>
+      <td>All fingers extended flat and close together, thumb tucked</td>
+      <td>Bhayānaka, Raudra</td>
+      <td>A serpent's hood, smoothing, a slapping motion, water sprinkled in ceremony</td>
+    </tr>
+    <tr>
+      <td>Mṛgaśīrṣa</td>
+      <td class="hs">मृगशीर्ष</td>
+      <td>Index, middle, and ring bent at middle joint, little and thumb free</td>
+      <td>Karuṇa, Bhayānaka</td>
+      <td>A deer's head, a woman summoning her lover, fear and timidity</td>
+    </tr>
+    <tr>
+      <td>Siṃhamukha</td>
+      <td class="hs">सिंहमुख</td>
+      <td>Index and little extended, middle and ring bent, thumb extended</td>
+      <td>Vīra, Raudra</td>
+      <td>A lion's face, a tiger, throwing, dispersing, sprinkling</td>
+    </tr>
+    <tr>
+      <td>Kāṅgula</td>
+      <td class="hs">काङ्गुल</td>
+      <td>All fingers bent at the knuckle, spread</td>
+      <td>Bībhatsa, Bhayānaka</td>
+      <td>Fruits, collecting small objects, a crab's claw, expressing repulsion</td>
+    </tr>
+    <tr>
+      <td>Alapadma</td>
+      <td class="hs">अलपद्म</td>
+      <td>All fingers spread wide and gently curved, thumb extended</td>
+      <td>Adbhuta, Śṛṅgāra</td>
+      <td>A fully opened lotus, beauty, the full moon, roundness, admiration</td>
+    </tr>
+    <tr>
+      <td>Catura</td>
+      <td class="hs">चतुर</td>
+      <td>Ring finger bent, thumb slightly away, others extended</td>
+      <td>Śṛṅgāra, Hāsya</td>
+      <td>Gold, recalling, a slow movement, slow-gait, a clever person</td>
+    </tr>
+    <tr>
+      <td>Bhramara</td>
+      <td class="hs">भ्रमर</td>
+      <td>Index curved touching thumb tip, middle extended, others bent</td>
+      <td>Śṛṅgāra, Adbhuta</td>
+      <td>A bee, a parrot, spring season, a cuckoo's song, a humming sound</td>
+    </tr>
+    <tr>
+      <td>Haṃsāsya</td>
+      <td class="hs">हंसास्य</td>
+      <td>Thumb, index, and middle meeting at tips, others extended</td>
+      <td>Śṛṅgāra, Śānta</td>
+      <td>A swan's beak, painting, stringing pearls, pointing to something small</td>
+    </tr>
+    <tr>
+      <td>Haṃsapakṣa</td>
+      <td class="hs">हंसपक्ष</td>
+      <td>All five fingers extended and spread, each slightly curved</td>
+      <td>Vīra, Adbhuta</td>
+      <td>A swan's wing, five, the wind, swimming, a spread wing in flight</td>
+    </tr>
+  </table>
+
+  <div class="divider-orn">❖ ❖ ❖</div>
+
+  <h1 class="sectionhead" id="sec-5">V.</h1>
+  <h2 class="sectiontitle">Dṛṣṭi-Bheda: The Thirty-Six Glances and the Primacy of the Eye</h2>
+
+  <h3>5.1 The Eye as the Body's Most Concentrated Expressive Site</h3>
+  <p>The Nāṭyaśāstra's Chapter XXI opens its treatment of the thirty-six dṛṣṭi-bhedas (glance-types) with a statement that the tradition consistently recites as axiomatic: yato hasta-s tato dṛṣṭiḥ, yato dṛṣṭis tato manaḥ, yato manas tato bhāvas, yato bhāvas tato rasa — "where the hand is, there the glance; where the glance is, there the mind; where the mind is, there the bhāva; where the bhāva is, there the rasa." This sequential formulation — usually attributed to the later Abhinayadarpaṇa tradition rather than to the Nāṭyaśāstra's own Chapter XXI text, though it captures a principle the Nāṭyaśāstra develops throughout — establishes the eye's glance not merely as one expressive element among many within the āṅgika register but as the element that ties the other elements together by providing their intentional direction: a hand-gesture has its expressive meaning confirmed, specified, and anchored to a rasa-orientation by the glance that accompanies it, and the glance in turn is what makes the performer's internal mental orientation (manaḥ) visible to the audience as a bhāva, which is what the audience can then taste as rasa.</p>
+
+  <h3>5.2 Eight Rasa-Glances and Twenty-Eight Situational Glances</h3>
+  <p>The thirty-six dṛṣṭi-bhedas are organised in two tiers: eight rasa-dṛṣṭis (one for each of the eight primary rasas) and twenty-eight additional situational or contextual glances that serve specific dramatic purposes — indicating a particular object, conveying a particular relational posture toward another character, marking a particular stage of an emotion's intensification — without being assigned to a single rasa. The eight rasa-dṛṣṭis constitute the most direct mapping within the entire āṅgika system between a named technical element and a specific rasa-category, and their examination reveals with particular clarity the precision of the tradition's code: each glance is specified not only by the position and movement of the eyeball but by the degree of aperture (eyelid opening), the degree of tension or relaxation in the orbital muscles, the direction and quality of focus (near, distant, unfocused, sharply focused), and — in the tradition's most subtle specification — the temporal quality of the gaze (sustained and unwavering, fleeting and shifting, gradually developing, suddenly arrested).</p>
+
+  <table class="datatable">
+    <caption>The Eight Rasa-Dṛṣṭis: Named Glances with Rasa-Assignments and Technical Descriptions</caption>
+    <tr>
+      <th>Rasa-Dṛṣṭi</th>
+      <th>Sanskrit</th>
+      <th>Rasa</th>
+      <th>Technical Description</th>
+      <th>Temporal Quality</th>
+    </tr>
+    <tr>
+      <td>Kāntā</td>
+      <td style="color:var(--sanskrit);font-family:var(--display);">कान्ता</td>
+      <td>Śṛṅgāra</td>
+      <td>Lids half-lowered, pupils gently moving, focus soft and near, corners of eyes slightly drawn toward inner canthus</td>
+      <td>Lingering; the gaze that does not hurry to leave its object</td>
+    </tr>
+    <tr>
+      <td>Bhayānakī</td>
+      <td style="color:var(--sanskrit);font-family:var(--display);">भयानकी</td>
+      <td>Bhayānaka</td>
+      <td>Lids wide-open, pupils contracted, gaze rapid and unsteady, whites visible at upper and lower margins</td>
+      <td>Darting; scanning the periphery without settling</td>
+    </tr>
+    <tr>
+      <td>Hāsinī</td>
+      <td style="color:var(--sanskrit);font-family:var(--display);">हासिनी</td>
+      <td>Hāsya</td>
+      <td>Lids slightly narrowed in the outer corners as if suppressing a smile, pupils animated, face-muscle engagement creating slight orbital crinkle</td>
+      <td>Quick and shifting; easily amused, easily distracted</td>
+    </tr>
+    <tr>
+      <td>Raudrī</td>
+      <td style="color:var(--sanskrit);font-family:var(--display);">रौद्री</td>
+      <td>Raudra</td>
+      <td>Lids fully open, pupils fixed and dilated, focus unwavering and penetrating, brows compressed downward</td>
+      <td>Locked; the gaze that does not release its object and does not blink</td>
+    </tr>
+    <tr>
+      <td>Karuṇā</td>
+      <td style="color:var(--sanskrit);font-family:var(--display);">करुणा</td>
+      <td>Karuṇa</td>
+      <td>Lids heavy, pupils unfocused or directed downward, orbital area shows muscular relaxation of grief, slight trembling of lower lid</td>
+      <td>Slow and sinking; the gaze that withdraws from the world it is looking at</td>
+    </tr>
+    <tr>
+      <td>Adbhutā</td>
+      <td style="color:var(--sanskrit);font-family:var(--display);">अद्भुता</td>
+      <td>Adbhuta</td>
+      <td>Lids at maximum aperture, pupils widely dilated, focus extremely wide as if trying to take in more than is visible, eyebrows raised</td>
+      <td>Arrested; the gaze that stops all other movement in order to see</td>
+    </tr>
+    <tr>
+      <td>Vīrā</td>
+      <td style="color:var(--sanskrit);font-family:var(--display);">वीरा</td>
+      <td>Vīra</td>
+      <td>Lids fully open and still, pupils steady and focused at medium distance, brows slightly elevated in controlled alertness, no trembling</td>
+      <td>Steady and unafraid; the gaze that meets what it sees without flinching</td>
+    </tr>
+    <tr>
+      <td>Bībhatsā</td>
+      <td style="color:var(--sanskrit);font-family:var(--display);">बीभत्सा</td>
+      <td>Bībhatsa</td>
+      <td>Lids nearly closing in revulsion, pupils averted to one side, head tending to turn away from the field of vision, nostrils involved in the same contraction</td>
+      <td>Contracting; the gaze that refuses to look while being unable to fully look away</td>
+    </tr>
+  </table>
+
+  <h3>5.3 The Dṛṣṭi-System's Continuity with Tonal Analysis</h3>
+  <p>Part Three's analysis of the three Vedic accents established that pitch-direction (rising, falling, neutral) functions as the primary carrier of affective information in the Sāmavedic melodic system, with finer differentiation achieved through secondary tonal modifications (svarabhaktis, vikāras). The dṛṣṭi-system presents a precise structural analogue in the visual-expressive register: the eye's aperture (the degree of lid-opening) functions as the primary carrier of affective-arousal information — wide aperture associated with high-arousal states (bhayānaka, adbhuta, raudra), narrow or half-closed aperture with low-arousal states (hāsya's amused narrowing, karuṇa's heavy-lidded grief, śṛṅgāra's soft half-closing) — while pupil-direction, focus-quality, temporal pattern, and accompanying brow- and orbital-muscle configurations function as the secondary modifiers that differentiate within the arousal dimension and specify which high- or low-arousal rasa a given glance instantiates. This parallel is not merely metaphorical; it reflects a structural feature of affective expression that the Indian tradition independently discovered in two sensory modalities (tonal and visual) and systematised with equal precision in both.</p>
+
+  <div class="divider-orn">❖ ❖ ❖</div>
+
+  <h1 class="sectionhead" id="sec-6">VI.</h1>
+  <h2 class="sectiontitle">Vācika-Abhinaya: Metre, Tone, and the Rasa-Producing Speech</h2>
+
+  <h3>6.1 The Verbal Register as the Meeting-Point of Two Traditions</h3>
+  <p>Vācika-abhinaya, the verbal register of dramatic representation, stands at the intersection of two distinct but convergent analytical traditions this series has developed across its preceding papers: the phonemic-precision tradition Part Two examined through Pāṇini's grammar, and the affective-tonal tradition Part Three examined through the Sāmavedic accent-system. The Nāṭyaśāstra's Chapters XV through XVII, which treat the verbal dimensions of dramatic performance — metre (chandas) and its relationship to dramatic context; the distinction between prākṛta and saṃskṛta registers and the character-types appropriate to each; the ten daśarūpaka dramatic-composition types and their structural properties — constitute a theory of performed speech that draws on both predecessors while integrating them into a system whose organising principle is neither grammatical correctness alone nor tonal affect alone but the rasa-producing capacity of dramatic utterance as a joint function of its phonemic precision, its tonal and prosodic quality, and its contextual positioning within the vibhāva-anubhāva configuration of a scene.</p>
+
+  <h3>6.2 Chandas as Rasa-Vehicle: The Prosodic Dimension of Affective Speech</h3>
+  <p>The tradition's recognition that different metres carry different affective tonal values — independently of any specific semantic content the verses metered in them may convey — is as old as the Vedic chandas-śāstra itself and is continuously operative through the Nāṭyaśāstra's treatment of dramatic verse. The Nāṭyaśāstra specifies that certain metres are appropriate to certain rasas and inappropriate to others: the śārdūlavikrīḍita's stately, long-limbed movement suits vīra and karuṇa contexts; the āryā's asymmetric, falling cadence suits śṛṅgāra and, in its more plaintive deployments, vipralambha-contexts specifically; the anuṣṭubh's balanced, four-beat regularity serves as the unmarked, neutral metre from which departures into more marked prosodic territory carry the affective weight of the departure itself. This metre-rasa mapping is not prescriptive in the sense of forbidding non-standard deployments; the tradition's own poetic practice demonstrates that skilled composers deploy a metre-rasa incongruity deliberately to produce irony, comic distance, or the disorienting emotional complexity of a character whose outer form does not match their inner state — an expressive possibility the system's codified norm makes available precisely because the norm is known and its violation is therefore perceptible as a deviation rather than a random variation.</p>
+
+  <h3>6.3 Tonal Colour in Dramatic Recitation: The Four Vāk-Prakāras</h3>
+  <p>Beyond metre, the Nāṭyaśāstra (Chapter XIX) identifies four modes of vocal production — vāk-prakāras — appropriate to dramatic performance: māgadhī (the sweet, melodious vocal quality appropriate to women and gentle, refined characters, with śṛṅgāra and karuṇa primary among its rasa-affinities); āvantī (the heavier, more resonant quality appropriate to heroic male characters, with vīra and raudra primary); prācyā (the clear, direct, unornamental quality appropriate to virtuous but not particularly refined characters); and dakṣiṇātyā (the more elaborate, ornamented quality associated with sophisticated court-culture contexts). These four vāk-prakāras function within vācika-abhinaya in direct continuity with the Sāmavedic tonal differentiation Part Three analysed: they mark, through qualities of vocal production independently of the verbal content being produced, the character-type and rasa-orientation that the speech's words will then specify further. A Rāma voiced in the āvantī quality and a Rāma voiced in the māgadhī quality are, in the tradition's system, presenting different aspects of the same character — the āvantī Rāma of the battle-sequences and the māgadhī Rāma of the Sītā-reunion scene being the same person modulated through the vocal register's rasa-appropriate variation, in a procedure structurally continuous with the Sāmavedic priest's modulation of the same svara-set through different accent-configurations to achieve different affective-ritual purposes.</p>
+
+  <div class="divider-orn">❖ ❖ ❖</div>
+
+  <h1 class="sectionhead" id="sec-7">VII.</h1>
+  <h2 class="sectiontitle">Sāttvika-Abhinaya: The Central Problem — Absorption vs. Simulation</h2>
+
+  <h3>7.1 Restating the Problem at Full Depth</h3>
+  <p>Part Four's Section 5.3 identified the tension within sāttvika-abhinaya as "the Nāṭyaśāstra's sharpest internal tension" and stated it precisely: if the eight sāttvika-bhāvas (stambha, sveda, romāñca, svarabheda, vepathu, vaivarṇya, aśru, pralaya) are, by the tradition's own definition, involuntary psychophysiological responses that arise specifically because they cannot be willed independently of the corresponding internal state, how can sāttvika-abhinaya be a teachable technique — a skill an actor trains, refines, and deploys at will across repeated performances of the same role? This paper has been building, through Sections I through VI, the technical vocabulary and analytical framework necessary to resolve this tension at a depth Part Four did not reach. The resolution this paper proposes is not a dissolution of the tension — the tension is genuine and the tradition knew it — but a specification of the precise intermediate psychological territory in which successful sāttvika-abhinaya operates, a territory the tradition itself maps through the technical concept of bhāvanā.</p>
+
+  <h3>7.2 Bhāvanā: Trained Imaginative Identification</h3>
+  <p>Bhāvanā — from √bhū ("to become") in its causative-nominal form, approximately "the causing-to-become" or "the cultivation of becoming" — names, in the Nāṭyaśāstra's later chapters and in the āṅgika-training literature that developed from it, a specific cognitive-imaginative practice through which an actor, in preparation for and during performance, cultivates a state of what this paper will call disciplined imaginative inhabitation of the represented character's perspective, situation, and affective condition — not the wholesale abandonment of the actor's own identity in the represented character (the tradition is consistently clear that such abandonment would constitute a psychologically dangerous and practically uncontrollable confusion of levels), but a structured, reversible, sustained imaginative orientation in which the actor's own cognitive and affective systems are directed, through trained concentration, into the channel of the character's situation with sufficient intensity and sustained duration that the sāttvika-bhāvas appropriate to that situation arise, in the actor's own psychophysiology, through the same mechanism that would produce them in an ordinary non-theatrical encounter with that situation.</p>
+
+  <p>The operative mechanism is more precisely specifiable than the phrase "imaginative identification" might suggest, and specifying it more precisely is what allows the tension identified in Section 7.1 to be resolved rather than merely restated. Bhāvanā does not require the actor to believe that the stage is actually Rāma's forest or that the actor performing Sītā is actually Sītā; the tradition nowhere suggests this level of breakdown in the actor's reality-orientation. What bhāvanā requires is that the actor's imaginative construction of the character's situation be detailed enough, specific enough, and sustained with sufficient concentration that it constitutes a genuine cognitive object — a vivid, internally inhabited scenario — capable of producing, through the standard psychophysiological pathways that connect cognitive-imaginative content to somatic response, the same involuntary responses that a non-imaginatively-constructed equivalent situation (the actual presence of a beloved person, the actual experience of grief at an actual loss) would produce. The decisive difference between successful bhāvanā and mere mechanical simulation is not a difference in the actor's external behaviour but a difference in the cognitive process generating that behaviour: successful bhāvanā generates the sāttvika response through its standard psychophysiological pathway (imagination → affective arousal → somatic response), while simulation attempts to generate the somatic response by directly mimicking its surface signs without engaging the standard pathway — and it is this difference in generative mechanism that explains why the tradition consistently judges simulation as producing inferior results in terms of rasa-production in the spectator.</p>
+
+  <h3>7.3 Why Bhāvanā-Generated Responses Produce Rasa More Reliably Than Simulation</h3>
+  <p>The tradition's judgment that bhāvanā-grounded sāttvika-abhinaya produces rasa more reliably than simulated sāttvika-abhinaya — a judgment stated as practical wisdom in the Nāṭyaśāstra's own performance-evaluation chapters and repeated throughout the later technical literature — receives its most complete theoretical explanation when connected to Abhinavagupta's sādhāraṇīkaraṇa-mechanism (Part Four Section 7.3). On Abhinavagupta's account, the spectator's rasāsvādana depends on the performance's vibhāva-anubhāva configuration being vivid enough and coherent enough to precipitate the manifestation of the spectator's own latent sthāyibhāva-saṃskāra. The vividness and coherence required are not merely formal properties of the performance's surface — the outward configuration of gestures, expressions, and voice-qualities — but are partly constituted by a quality of internal consistency, authenticity of generation, that a sahṛdaya spectator registers pre-reflectively, in a way analogous to how a native speaker of a language registers the difference between a fluent speaker's unforced natural rhythm and a non-native speaker's consciously managed grammatical correctness: both may produce formally correct utterances, but only the fluent speaker's production has the temporal-prosodic texture that triggers the native listener's language-processing in the full, absorbed way that makes communication immediate rather than effortful. Simulation-generated sāttvika-bhāvas have, correspondingly, a temporal and textural quality that differs detectably from bhāvanā-generated ones, even when the surface configuration is formally identical — and this detectable difference is what the tradition means when it says that simulation "fails to move the audience" in the way genuine sāttvika-abhinaya does.</p>
+
+  <h3>7.4 The Three-Zone Model: Between Volitional Control and Pure Involuntariness</h3>
+  <p>This paper proposes a three-zone model of the actor's psychophysiological territory, derived from the Nāṭyaśāstra's own differentiated treatment of the three categories of abhinaya-response, that makes the sāttvika-abhinaya problematic fully tractable. Zone One — the zone of fully voluntary, directly willed technical execution — encompasses āṅgika and āhārya abhinaya: the positioning of hands, the forming of dṛṣṭi-bhedas, the selection and execution of karaṇas, the wearing of costume. These elements are under direct volitional control and do not require bhāvanā for their correct execution; they can be technically correct in a performance in which the actor is psychologically disengaged from the character's situation, though a fully sāmagrī performance will require that they be coordinated with bhāvanā rather than merely formally correct. Zone Three — the zone of genuinely involuntary response — encompasses the sāttvika-bhāvas in their fully involuntary mode: the aśru that wells up spontaneously in a performer who has accidentally touched genuine personal grief during a scene of karuṇa, without any deliberate direction of that grief into the performative context. Zone Three responses occur in performance, and the tradition treats them as signs of the actor's deep sāttvika engagement; but they are not reliably producible on demand and cannot constitute the technical basis of a repeatable performance-practice. Zone Two — the operative zone of bhāvanā — is the intermediate territory between these poles: the zone of responses that are not directly willable at the level of their somatic output (one cannot directly will one's hair to stand on end) but are indirectly producible by voluntarily directing cognitive-imaginative processes (bhāvanā) that, when sustained with sufficient concentration and specificity, produce the somatic responses through their standard psychophysiological pathway. Sāttvika-abhinaya-as-technique occupies Zone Two: it is neither Zone One's direct volitional execution nor Zone Three's wholly involuntary overwhelming, but the disciplined cultivation of the cognitive conditions that, when achieved, allow the somatic responses to arise through their own standard mechanism.</p>
+
+  <div class="formula-box">
+    <div class="formula-main">भावना → भावः → सात्त्विकभावः → रसः</div>
+    <div class="formula-translit">bhāvanā → bhāva → sāttvika-bhāva → rasa</div>
+    <div class="formula-note">The generative sequence of sāttvika-abhinaya: trained imaginative cultivation (bhāvanā) produces the internal affective state (bhāva) whose psychophysiological correlates (sāttvika-bhāva) make the state perceptible as an anubhāva, completing the vibhāva-anubhāva configuration that occasions rasa-manifestation in the sahṛdaya. Zone Two is the domain of bhāvanā; sāttvika-bhāva is Zone Two's output and the vibhāva-anubhāva system's most reliable signal.</div>
+  </div>
+
+  <div class="divider-orn">❖ ❖ ❖</div>
+
+  <h1 class="sectionhead" id="sec-8">VIII.</h1>
+  <h2 class="sectiontitle">Āhārya-Abhinaya: Costume, Colour, and the Rasa-Frame</h2>
+
+  <h3>8.1 The External Register as Pre-Cognitive Priming</h3>
+  <p>Āhārya-abhinaya — the register of costume (veśa), makeup and facial colour-coding (aṅgaracana), ornamentation (ābharaṇa), and stage-properties (upakāraṇa) — occupies a structurally distinct position within the four-fold abhinaya system because its rasa-producing work is completed before the performance properly begins: the moment a spectator perceives the performer's visual presentation (costume-colour, makeup-type, ornament-design) the performance's rasa-orientation has already been communicated, through the coded iconographic register the tradition has established and the spectator familiar with that register already carries as a categorical expectation, without a single word spoken or gesture executed. This pre-cognitive priming function — establishing the sahṛdaya's perceptual set before the performance's verbal and gestural elements have engaged their more complex meaning-making processes — is āhārya-abhinaya's specific contribution to sāmagrī, and it is a contribution that a purely philosophical account of rasa-theory, attending only to the vibhāva-anubhāva-vyabhicāribhāva apparatus, systematically undervalues.</p>
+
+  <h3>8.2 The Colour-Coding System: Nāṭyaśāstra Chapter XXI</h3>
+  <p>The Nāṭyaśāstra's Chapter XXI (on nepathya, the stage-wardrobe and makeup department) specifies a chromatic code whose rasa-assignments are directly continuous with the colour-symbolism Part Four's Section III established for each rasa-card: the same associations (Śṛṅgāra → dark blue-black/śyāma, Vīra → golden/gaura, Raudra → red/rakta, Bhayānaka → black/kṛṣṇa, Karuṇa → grey/kapota, Hāsya → white/śveta, Bībhatsa → blue/nīla, Adbhuta → yellow/pīta) that the rasa-sthāyibhāva pairing carries in abstract systematisation are encoded in the costume and makeup choices for characters whose dominant rasa is each of the eight. A character defined by karuṇa enters in grey tones, not for any naturalistic reason (grief does not literally make people grey in the world) but because the tradition has established a code in which that chromatic signal reliably primes the sahṛdaya's karuṇa-oriented perceptual set, making the subsequent āṅgika and vācika anubhāvas land with maximum categorical clarity in a perceptual field already oriented toward grief-recognition.</p>
+
+  <h3>8.3 The Makeup Taxonomy: Character-Types and Their Visual Codes</h3>
+  <p>Beyond the rasa-colour-coding, the Nāṭyaśāstra's Chapter XXI establishes a detailed character-type taxonomy encoded in specific facial makeup patterns. The text distinguishes, for purposes of makeup specification, character-types including: the nāyaka (hero-protagonist) in his various modes (dhīrodātta, the noble and composed; dhīraśānta, the calm and spiritually-oriented; dhīralalita, the gentle and cultured; dhīroddhata, the passionate and impetuous); the nāyikā (heroine) in her eight modes (svādhīnapatiikā, prositabhartṛkā, khaṇḍitā, virahotkanthitā, vāsasajjā, abhisārikā, vipralabdhā, kalahāntaritā — each named mode being a distinct relational-emotional configuration within śṛṅgāra's domain); the vidūṣaka (comic attendant); the vīra (hero-in-action); the pīṭhamarda, ceṭa, and other subsidiary character-types. Each type's makeup specification encodes not only the character's rasa-orientation (the dhīrodātta nāyaka will be in tones associated with śṛṅgāra and śānta, the dhīroddhata nāyaka in tones associated with raudra and vīra) but the character's social position, regional origin, and spiritual or worldly orientation — establishing, through the āhārya register, a complete semiotic of character-identity that the spectator reads simultaneously with the performance's other registers, each register contributing its own information-type to the sāmagrī that makes rasa-manifestation maximally available.</p>
+
+  <div class="divider-orn">❖ ❖ ❖</div>
+
+  <h1 class="sectionhead" id="sec-9">IX.</h1>
+  <h2 class="sectiontitle">The Actor's Own Experience: Bhāvanā, Rasāsvādana, and the Production-Side of Rasa</h2>
+
+  <h3>9.1 Restating the Question from Part Four</h3>
+  <p>Part Four's Section 11.1 left explicitly open the question of whether the actor undergoes rasāsvādana in the same sense the sahṛdaya-spectator does, noting that the resolution "depends on embodied, technique-level considerations about the actor's training that belong more properly to Part Five's domain." Section VII of the present paper has now provided those technique-level considerations: the three-zone model (Section 7.4) and the bhāvanā-mechanism (Section 7.2) together provide the theoretical basis for a definite answer, which this section develops in full.</p>
+
+  <h3>9.2 The Production-Side vs. Reception-Side of Rasa-Contact</h3>
+  <p>This paper's answer to the actor-experience question is that the actor, during successful bhāvanā-grounded sāttvika-abhinaya, undergoes a form of rasa-contact that is structurally distinct from but not inferior to the sahṛdaya-spectator's rasāsvādana — a contact this paper calls, to mark the distinction while preserving the parallelism, production-side rasa-contact, in contrast to the spectator's reception-side rasāsvādana. The difference is not a difference in the quality or genuineness of the experience but in the direction from which the sādhāraṇīkaraṇa-mechanism is approached. The sahṛdaya-spectator approaches the generalised sthāyibhāva from the outside: they begin with the performance's particular, specified vibhāva-anubhāva configuration and are precipitated, through that configuration's action on their own latent saṃskāras, into contact with a generalised affective form freed from the performance's own particulars (sādhāraṇīkaraṇa operating, as Part Four's Section 7.3 established, to strip the particulars away in the very act of the spectator's absorption). The actor-in-bhāvanā approaches the generalised sthāyibhāva from the inside: they begin with a disciplined imaginative construction of a particular scenario (the character's situation) and are precipitated, through sustained bhāvanā-engagement with that particular scenario, into the sāttvika-bhāvas whose occurrence signals that the actor's own latent saṃskāras have been engaged — at which point, this paper argues, the actor's own experience undergoes a form of sādhāraṇīkaraṇa that the tradition names, in its technical vocabulary for the actor's internal condition, as bhāva-samāveśa, the complete inward absorption in the bhāva, a state in which the actor's personal identity and the character's situation have become, for the duration of that absorption, a single, undivided experiential field.</p>
+
+  <h3>9.3 Bhāva-Samāveśa and Its Implications for the Theory of Skilled Practice</h3>
+  <p>The concept of bhāva-samāveśa — and the broader account of production-side rasa-contact of which it is the technical name — carries implications for the series' developing theoretical framework that extend beyond the Nāṭyaśāstra's specific context and anticipate Part Six's treatment of Yoga-śāstra's theory of citta-vṛtti and disciplined attention. The core implication is that skilled embodied practice, in the tradition's account of what the actor's trained performance involves, is not merely an instrumental means to the end of rasa-production in the spectator — a tool whose value is entirely derivative from its product's value — but is itself, in its most accomplished form, a mode of access to the same rasa-domain that spectatorial rasāsvādana accesses from its different direction. The actor and the sahṛdaya are, on this account, not in the asymmetric relationship of tool and beneficiary but in a relationship of complementary approaches to a shared domain of experience — the domain of generalised, aesthetically distanced, sādhāraṇīkaraṇa-mediated affective form that the tradition names rasa — whose full realisation requires both the production-side discipline of bhāvanā and the reception-side formation of the sahṛdaya's saṃskāra-enriched citta. This parallel has immediate implications for Part Six: if the actor's trained bhāvanā-practice constitutes a mode of citta-cultivation that produces access to a domain of experience not otherwise available, then the structural relationship between bhāvanā-practice and rasāsvādana closely parallels the relationship between Pātañjala Yoga's aṣṭāṅga-practice and samādhi — a parallel this paper flags explicitly as Part Six's starting-point.</p>
+
+  <div class="divider-orn">❖ ❖ ❖</div>
+
+  <h1 class="sectionhead" id="sec-10">X.</h1>
+  <h2 class="sectiontitle">Classical Dance Lineages and the Nāṭyaśāstra's Living Transmission</h2>
+
+  <h3>10.1 The Transmission Problem: From Text to Living Tradition</h3>
+  <p>The Nāṭyaśāstra's technical chapters constitute one of the most elaborate performance-theory documents in any cultural tradition; but a performance-theory document, however detailed, cannot by itself transmit a performance tradition, because performance involves embodied knowledge — the specific feel, weight, timing, and internal experience of executing a karaṇa correctly — that no text, however precise its descriptions, can fully encode. The living transmission of the Nāṭyaśāstra's technical system therefore required, and received, unbroken lineages of guru-śiṣya training in which the text's specifications served as a theoretical and terminological framework for embodied training whose content was transmitted primarily through demonstration, correction, and accumulated practice rather than through the text's own words. The major classical Indian dance forms that survive today — Bharatanāṭyam, Odissi, Kūḍiyāṭṭam, Mohinīyāṭṭam, Kuchipudi, Manipuri, and others — are the living results of these transmission-lineages, and their specific handling of the Nāṭyaśāstra's technical inheritance constitutes the most direct evidence available for how the text's prescriptions have been understood, interpreted, extended, and in some cases departed from in the course of two millennia of performance practice.</p>
+
+  <h3>10.2 Bharatanāṭyam: The Tanjāvūr Reconstruction and the Sāttvika Question</h3>
+  <p>Bharatanāṭyam, the form most widely taught, performed, and studied globally among the classical Indian dance traditions, represents in its current form a largely nineteenth-century reconstruction — the Tanjāvūr Quartet's systematisation of the devadāsī performance tradition of Tamil Nadu into the technically codified, stage-presentable form that entered urban middle-class cultural life in the twentieth century through the efforts of Rukmini Devi Arundale, E. Krishna Iyer, and their contemporaries — whose relationship to the Nāṭyaśāstra's original technical specification is at once highly conscious (the tradition explicitly grounds its terminology, its hasta-vocabulary, and its structural principles in the Nāṭyaśāstra and the Abhinayadarpaṇa) and substantially creative (the reconstruction necessarily involved interpretive choices, stylistic selections, and technical innovations that the source texts do not determine univocally). For this paper's central problematic, the most significant feature of Bharatanāṭyam's inheritance is its treatment of abhinaya, particularly sāttvika-abhinaya: the tradition's padavarnams and padams — the abhinaya-intensive solo forms in which a single performer interprets devotional or erotic Sanskrit and Tamil texts through sustained, multi-verse sāttvika engagement — represent the Nāṭyaśāstra's sāttvika-abhinaya ideal in its most developed, most demanding, and most directly observable contemporary form, and their practitioners' own accounts of the internal experience of sustained padam-abhinaya constitute some of the most direct first-person evidence available for what bhāvanā feels like from the inside.</p>
+
+  <h3>10.3 Kūḍiyāṭṭam: The Oldest Living Theatre and Its Āṅgika Fidelity</h3>
+  <p>Kūḍiyāṭṭam, the Sanskrit theatre tradition of Kerala recognised by UNESCO as an Intangible Cultural Heritage of Humanity, is widely regarded by scholars of Indian performance as the living form most directly continuous with the Nāṭyaśāstra's own technical specifications — not because it preserves every element of the text's prescriptions unchanged (no living tradition does or could), but because its extreme conservatism in training methods, its guru-śiṣya transmission without institutional breaks, and its maintenance of performance forms (particularly the Āṭṭaprakāram and Kramadīpika performance manuals of the Cakyar and Nambiar families) traceable through continuous use to the medieval period give it a relationship to the Nāṭyaśāstra's āṅgika-abhinaya system — particularly the dṛṣṭi-bhedas, the śiro-bhedas, and the movement of the nine pratyaṅgas — more directly evidential than any other living tradition. The Kūḍiyāṭṭam performer's training in the thirty-six dṛṣṭi-bhedas, for instance, involves not merely the formal production of each named glance but sustained practice — sometimes lasting months for a single dṛṣṭi — in producing each glance's precise temporal quality (the lingering of the kāntā, the darting of the bhayānakī, the locking of the raudrī) through a training methodology that treats the eye as the body's most technically demanding instrument and that dedicates a larger proportion of total training-time to dṛṣṭi-work than any other classical Indian form.</p>
+
+  <h3>10.4 Odissi and Mohinīyāṭṭam: Distinct Lineages, Shared Principles</h3>
+  <p>Odissi and Mohinīyāṭṭam represent, among the classical forms, the most distinctive aesthetic departures from the Bharatanāṭyam model while remaining within the Nāṭyaśāstra's foundational technical framework. Odissi's characteristic tribhaṅgi posture — the triple bend of head, torso, and hips that creates its distinctive sinuous line — is not specified in the Nāṭyaśāstra's āṅgika-taxonomy by that name, but maps onto a specific configuration of the sthānakas and grivā-bhedas that the text does specify, functioning within Odissi's predominantly śṛṅgāra-oriented expressive universe as the fundamental default posture from which all other movements begin and to which they return — the posture that marks the body's resting orientation as already aesthetically and affectively charged with śṛṅgāra's graceful, sensuous quality, before a single conscious gesture has been initiated. Mohinīyāṭṭam, the form attributed to female performers of Kerala, develops an especially refined interpretation of the sāttvika-abhinaya problematic through its characteristic soft, swaying, internally-absorbed performance quality: Mohinīyāṭṭam performers and teachers consistently describe the form's sāttvika ideal not as the production of visible sāttvika-bhāvas for an audience's recognition but as the cultivation of an internal quality of absorption (bhāva-samāveśa, in this paper's terminology) whose outer visibility to the audience is a by-product of genuine depth rather than a deliberately managed external effect — a description that aligns precisely with Section 7.2's account of bhāvanā as the Zone Two mechanism through which genuine sāttvika response is produced.</p>
+
+  <div class="divider-orn">❖ ❖ ❖</div>
+
+  <h1 class="sectionhead" id="sec-11">XI.</h1>
+  <h2 class="sectiontitle">Limits and the Forward Problem</h2>
+
+  <h3>11.1 The Technique-Versus-Absorption Limit: What the Technical Account Leaves Unsaid</h3>
+  <p>The three-zone model of Section 7.4 and the bhāvanā-account of Section 7.2 resolve the sāttvika-abhinaya problematic at the level of mechanism — specifying what cognitive process bhāvanā is and why it produces genuine sāttvika-bhāvas through its standard psychophysiological pathway rather than simulating their surface signs. But the technical account of how bhāvanā works does not, by itself, explain how bhāvanā is cultivated — what training practice, over what duration, through what specific methods, produces the degree of concentrated imaginative orientation that the Zone Two mechanism requires to function. This cultivation-question belongs not to abhinaya-theory specifically but to the broader theory of disciplined attentional and imaginative practice that Pātañjala Yoga's aṣṭāṅga system is, across the Indian tradition, the most systematically developed account of. The limit of the present paper's account is precisely the limit at which abhinaya-theory's technical specificity gives way to Yoga-śāstra's disciplinary specificity — the point where the question of what to do is answered in sufficient detail, but the question of how to train oneself to be capable of doing it remains to be addressed.</p>
+
+  <h3>11.2 The Collective Experience Limit: Theory Without Community</h3>
+  <p>Part Four's Section 11.3 identified the untheorised relationship between rasa-theory's individually-pitched account of rasāsvādana and the collective, co-present character of theatrical audience-experience as a genuine gap in even Abhinavagupta's synthesis. The present paper's account of abhinaya deepens rather than resolves this gap: Section X's treatment of the living traditions has repeatedly touched on the specific character of their social and communal performance contexts — the temple performance of Kūḍiyāṭṭam, the court performance of classical forms — without developing a theory of how the co-presence of multiple sahṛdayas in a shared space modifies or enhances each individual's rasāsvādana. The Nāṭyaśāstra's own chapters on theatre architecture (II through V) suggest the tradition took the spatial and social dimensions of performance seriously as practical matters — the prescribed dimensions of the theatre, the seating arrangements, the acoustic properties — but the theoretical integration of these collective-spatial dimensions with the individually-pitched rasa-theory remains incomplete in the tradition itself, not only in the secondary literature.</p>
+
+  <h3>11.3 The Citta-Formation Limit: Technique Without Depth-Psychology</h3>
+  <p>The third limit this paper specifies is the most fundamental of the three, and the one whose address most directly motivates Part Six's subject-matter. Both the actor's bhāvanā-cultivation and the sahṛdaya's saṃskāra-based rasa-competence depend, on the accounts developed in this paper and Part Four, on the citta having been formed through sustained, structured practice toward a specific capacity: the capacity for the kind of concentrated, absorbed, discriminating, affectively open attention that makes Zone Two functioning possible in the actor and makes sādhāraṇīkaraṇa-mediated tasting possible in the spectator. But the account of what this citta-formation involves — what it is to train a mind toward concentrated absorption, what the relationship is between attention's quality and the depth of affective discrimination it can achieve, what mental states must be overcome and what capacities developed for the citta to become yoga-kṣema ("secured in its own stability") enough to sustain bhāvanā — is precisely the subject-matter of Yoga-śāstra, and the present paper cannot resolve this limit without entering Yoga-śāstra's domain, which Part Six will do in full.</p>
+
+  <div class="divider-orn">❖ ❖ ❖</div>
+
+  <h1 class="sectionhead" id="sec-12">XII.</h1>
+  <h2 class="sectiontitle">Forward to Part Six: From Abhinaya to Citta-Vṛtti</h2>
+
+  <h3>12.1 What This Paper Has Established</h3>
+  <p>The present paper has developed twelve results at a depth exceeding Part Four. First, it established abhinaya's position within the Nāṭyaśāstra's architecture, distinguishing the text's technical chapters from Chapter VI's philosophical content and arguing for their integration in the concept of sāmagrī. Second, it reconstructed āṅgika-abhinaya through its complete three-tier taxonomy (aṅga, upāṅga, pratyaṅga), the thirteen śiro-bhedas, the nine grivā-bhedas, and the remaining major-limb movement-systems. Third, it analysed the 108 karaṇas and thirty-two aṅgahāras as the phoneme-and-word levels of the āṅgika system's expressive-kinetic grammar, with specific attention to the Chidambaram sculptural evidence as the primary living link between text and performance. Fourth, it developed the twenty-four asamyuta-hastas in full — each with its physical formation, primary rasa-association, and representative semantic inventory — together with the structural logic of the saṃyuta-hasta system. Fifth, it developed the thirty-six dṛṣṭi-bhedas in full, with the eight rasa-dṛṣṭis individually described, the continuity with Part Three's tonal analysis established, and the tradition's axiom (yato hasta-s tato dṛṣṭiḥ) placed in its full technical context. Sixth, it examined vācika-abhinaya through the metre-rasa mapping, the four vāk-prakāras, and their continuity with Parts Two and Three's analyses. Seventh, it resolved the sāttvika-abhinaya problematic through the bhāvanā-mechanism and the three-zone model, establishing Zone Two as the operative domain of trained sāttvika-abhinaya. Eighth, it examined āhārya-abhinaya's pre-cognitive priming function, the chromatic-rasa code, and the makeup taxonomy of character-types. Ninth, it addressed the actor's own rasāsvādana-question directly, proposing production-side rasa-contact as a structurally distinct but genuine form of rasa-access, and identifying bhāva-samāveśa as its technical name in the tradition's own vocabulary. Tenth, it examined four major classical dance lineages — Bharatanāṭyam, Kūḍiyāṭṭam, Odissi, Mohinīyāṭṭam — as living transmissions of the Nāṭyaśāstra's technical inheritance, treating each as an interpretive response to the same foundational technical system. Eleventh, it specified three genuine limits preparing Part Six's necessity. Twelfth, in the present section, it executes the handoff to Part Six.</p>
+
+  <h3>12.2 The Handoff to Part Six</h3>
+  <p>Part Six — <em>Yoga-Śāstra: Citta-Vṛtti and Disciplined Attention</em> — will take up the third limit of Section 11.3 as its central task: the theory of citta-formation through disciplined attentional practice, examined through Pātañjali's Yogasūtra, its major commentaries (Vyāsa's Bhāṣya foremost, and Vācaspati Miśra's Tattvavaiśāradī), and the broader Yoga-śāstra literature's account of what it means to stabilise, concentrate, and ultimately dissolve the citta's habitual vṛtti-patterns — the waves of ordinary mental activity — in the process of developing the samādhi-capacity that Yoga treats as the discipline's culmination. Three contributions from the present paper feed directly into Part Six's argument. First, the actor's bhāvanā-practice, described in Section 7.2 and identified in Section 9.3 as a mode of citta-cultivation parallel in structure to Pātañjali's dhāraṇā (sustained concentration on a single object), will serve as Part Six's primary bridge-concept between the aesthetic domain Parts Four and Five have been developing and the yogic domain Part Six opens. Second, the three-zone model of Section 7.4 — distinguishing fully voluntary, Zone Two bhāvanā-cultivated, and Zone Three involuntary responses — maps directly onto Pātañjali's own tripartite account of the citta's relationship to voluntary action (savicāra/nirvicāra samāpatti in its lower and higher forms), and this mapping will allow Part Six to locate the Yoga-śāstric discipline within the same categorical framework the abhinaya-system has established. Third, the open question of collective rasāsvādana (Section 11.2) will receive partial address in Part Six's treatment of samādhi's relationship to the shared experiential field that the Yoga tradition describes through the concept of puruṣa — the question of whether individual samādhi-realisations share a common ground returning, from a different philosophical direction, to the question the Nāṭyaśāstra's architectural specification of the theatrical space raised without answering.</p>
+
+  <div class="context-box">
+    <h3>Preview of Part Six: Yoga-Śāstra — Citta-Vṛtti and Disciplined Attention</h3>
+    <p>Part Six will examine the Yogasūtra of Patañjali and its principal commentaries as the Indian tradition's most systematic account of what citta-formation through disciplined attentional practice involves and achieves. Five themes will dominate Part Six's analysis: the definition and taxonomy of citta-vṛtti (the five categories of mental fluctuation — pramāṇa, viparyaya, vikalpa, nidrā, smṛti — whose restraint constitutes yoga); the aṣṭāṅga or eight-limbed framework (yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, dhyāna, samādhi) as a progressive citta-formation programme structurally analogous to both the Sāmavedic priest's training (Part Three) and the classical dancer's abhinaya-training (the present paper); the relationship between the progressive samāpatti-states and the actor's Zone Two bhāvanā — a relationship this paper has established as the bridge concept between Parts Five and Six; the Yoga-śāstric account of saṃskāra-formation and dissolution (karmāśaya, saṃskāra-vāsanā) in its relationship to the affective-saṃskāra model Parts Three and Four developed; and the preparation of the handoff to Part Seven's treatment of vyākaraṇa and nyāya, in which the citta shaped by yoga will be examined as the cognitive instrument that makes the highest orders of śāstric discrimination possible.</p>
+  </div>
+
+  <blockquote class="pull">
+    The body trained in abhinaya is not a passive medium through which an inner state is transmitted outward; it is the instrument through which the performer's own citta, directed by bhāvanā into the interior of a character's situation, produces the somatic signs that allow a sahṛdaya's citta — equally prepared, equally formed, approaching from its different direction — to recognise not "what this character feels" but what any sentient being, including itself, has always already carried as the latent possibility of this particular human experience: grief, wonder, love, heroic resolve, the peace that has gone beyond disturbance. This recognition is rasa. The body's skill is what makes the recognition possible. The citta's formation is what makes the skill possible. And what makes the citta's formation possible is what Part Six must now address.
+    <span class="attrib">Series B · Editorial Framework</span>
+  </blockquote>
+
+  <div class="divider-orn">❖ ❖ ❖</div>
+
+  <section id="footnotes">
+    <h2 class="sectiontitle" style="font-size:22px;">Footnotes</h2>
+    <ol class="footnotes">
+      <li><sup>1</sup> On the Nāṭyaśāstra's internal architecture and the distinction between philosophical and technical chapters: Manomohan Ghosh, trans., <i>The Nāṭyaśāstra</i>, Vol. I (Calcutta: Manisha Granthalaya, 1967), Introduction; and Adya Rangacharya, <i>Introduction to Bharata's Nāṭyaśāstra</i> (New Delhi: Munshiram Manoharlal, 1966).</li>
+      <li><sup>2</sup> On the etymology and technical scope of abhinaya: Kapila Vatsyayan, <i>Bharata: The Nāṭyaśāstra</i> (New Delhi: Sahitya Akademi, 1996), Chapter 3; and Farley Richmond, Darius Swann, and Phillip Zarrilli, eds., <i>Indian Theatre: Traditions of Performance</i> (Honolulu: University of Hawaii Press, 1990).</li>
+      <li><sup>3</sup> On the concept of sāmagrī and integrated performance: Pramod Kale, <i>The Theatric Universe: A Study of the Nāṭyaśāstra</i> (Bombay: Popular Prakashan, 1974), pp. 88–112.</li>
+      <li><sup>4</sup> On the six-fold āṅgika classification and śiro-bhedas: Bharata, <i>Nāṭyaśāstra</i>, Chapters VIII–IX, trans. Ghosh; and Nandikeśvara, <i>Abhinayadarpaṇa</i>, trans. Manomohan Ghosh (Calcutta: Manisha Granthalaya, 1975).</li>
+      <li><sup>5</sup> On the 108 karaṇas: V. Raghavan, "Some Concepts of the Nāṭyaśāstra," <i>Journal of the Music Academy</i> (Madras) 26 (1955): 1–49; and Kapila Vatsyayan, <i>Classical Indian Dance in Literature and the Arts</i> (New Delhi: Sangeet Natak Akademi, 1968).</li>
+      <li><sup>6</sup> On the Chidambaram karaṇa sculptures: V. Raghavan, <i>The Nataraja Temple, Chidambaram</i> (Madras: Music Academy, 1963); and Leela Samson, <i>Rhythm in Joy: Classical Indian Dance Traditions</i> (New Delhi: Lustre Press, 1987).</li>
+      <li><sup>7</sup> On the hasta-mudrā system and the Abhinayadarpaṇa: Nandikeśvara, <i>Abhinayadarpaṇa</i>, trans. Ghosh; and Reginald and Jamila Massey, <i>The Dances of India</i> (London: Tricolor Books, 1989), pp. 44–89.</li>
+      <li><sup>8</sup> On the dṛṣṭi-bhedas and the axiom yato hasta-s: Nandikeśvara, <i>Abhinayadarpaṇa</i>, verses 36–60; and Sunil Kothari, ed., <i>Bharatanatyam: Indian Classical Dance Art</i> (Bombay: Marg Publications, 1979).</li>
+      <li><sup>9</sup> On vācika-abhinaya and the chandas-rasa mapping: Bharata, <i>Nāṭyaśāstra</i>, Chapters XV–XVII, trans. Ghosh; and V. Raghavan and Nagendra, eds., <i>An Introduction to Indian Poetics</i> (Bombay: Macmillan, 1970).</li>
+      <li><sup>10</sup> On bhāvanā and the actor's imaginative identification: Abhinavagupta, <i>Abhinavabhāratī</i>, on Nāṭyaśāstra XXIV, analysed in Raniero Gnoli, <i>The Aesthetic Experience According to Abhinavagupta</i>, 2nd ed. (Varanasi: Chowkhamba Sanskrit Series, 1968), pp. 96–115; and Richard Schechner, <i>Between Theater and Anthropology</i> (Philadelphia: University of Pennsylvania Press, 1985), Chapter 6.</li>
+      <li><sup>11</sup> On āhārya-abhinaya and the costume-colour system: Bharata, <i>Nāṭyaśāstra</i>, Chapter XXI, trans. Ghosh; and Phillip Zarrilli, "For Whom Is the King a King?" in <i>Indian Theatre</i>, ed. Richmond, Swann, and Zarrilli, pp. 3–64.</li>
+      <li><sup>12</sup> On Bharatanāṭyam and the Tanjāvūr reconstruction: Avanthi Meduri, "Bharatanatyam: What Are You?" <i>Asian Theatre Journal</i> 5 (1988): 1–22; and Rukmini Devi Arundale, <i>The Spiritual Background of Indian Dance</i> (Madras: Theosophical Publishing House, 1952).</li>
+      <li><sup>13</sup> On Kūḍiyāṭṭam: Farley Richmond, "Kūttiyāttam," in <i>Indian Theatre</i>, ed. Richmond et al., pp. 87–117; and Farida Sarabhai, <i>Kudiyattam: Sanskrit Theatre of Kerala</i> (Ahmedabad: Darpana Academy, 1996).</li>
+      <li><sup>14</sup> On Odissi: Sunil Kothari, <i>Odissi: Indian Classical Dance Art</i> (Bombay: Marg Publications, 1990).</li>
+      <li><sup>15</sup> On Mohinīyāṭṭam: Leela Omchery Bhatt and Deepti Omchery Bhatt, <i>Studies in Mohiniyattam</i> (New Delhi: Sangeet Natak Akademi, 1995).</li>
+    </ol>
+  </section>
+
+  <div class="divider-orn">★</div>
+
+  <section id="bibliography">
+    <h2 class="sectiontitle" style="font-size:22px;">Bibliography</h2>
+    <h4 style="color:var(--ink-dim);text-transform:uppercase;letter-spacing:.06em;font-size:14px;">Primary Sources</h4>
+    <p class="dim" style="font-size:14.5px;">
+    Bharata. <i>Nāṭyaśāstra.</i> Ed. Madhusūdana Śāstrī. 4 vols. Varanasi: Chaukhamba Sanskrit Series, 1971.<br>
+    Ghosh, Manomohan, trans. <i>The Nāṭyaśāstra.</i> 2 vols. Calcutta: Manisha Granthalaya, 1967.<br>
+    Rangacharya, Adya, trans. <i>The Nāṭyaśāstra: English Translation with Critical Notes.</i> New Delhi: Munshiram Manoharlal, 1996.<br>
+    Nandikeśvara. <i>Abhinayadarpaṇa.</i> Trans. Manomohan Ghosh. Calcutta: Manisha Granthalaya, 1975.<br>
+    Abhinavagupta. <i>Abhinavabhāratī</i> (commentary on the Nāṭyaśāstra, Chapters I–VII). Partial analysis in Gnoli (below) and Masson and Patwardhan (below).
+    </p>
+
+    <h4 style="color:var(--ink-dim);text-transform:uppercase;letter-spacing:.06em;font-size:14px;margin-top:24px;">Secondary Sources — Abhinaya, Performance, and Dance</h4>
+    <p class="dim" style="font-size:14.5px;">
+    Vatsyayan, Kapila. <i>Bharata: The Nāṭyaśāstra.</i> New Delhi: Sahitya Akademi, 1996.<br>
+    Vatsyayan, Kapila. <i>Classical Indian Dance in Literature and the Arts.</i> New Delhi: Sangeet Natak Akademi, 1968.<br>
+    Richmond, Farley, Darius Swann, and Phillip Zarrilli, eds. <i>Indian Theatre: Traditions of Performance.</i> Honolulu: University of Hawaii Press, 1990.<br>
+    Kale, Pramod. <i>The Theatric Universe: A Study of the Nāṭyaśāstra.</i> Bombay: Popular Prakashan, 1974.<br>
+    Samson, Leela. <i>Rhythm in Joy: Classical Indian Dance Traditions.</i> New Delhi: Lustre Press, 1987.<br>
+    Kothari, Sunil, ed. <i>Bharatanatyam: Indian Classical Dance Art.</i> Bombay: Marg Publications, 1979.<br>
+    Kothari, Sunil. <i>Odissi: Indian Classical Dance Art.</i> Bombay: Marg Publications, 1990.<br>
+    Bhatt, Leela Omchery, and Deepti Omchery Bhatt. <i>Studies in Mohiniyattam.</i> New Delhi: Sangeet Natak Akademi, 1995.<br>
+    Meduri, Avanthi. "Bharatanatyam: What Are You?" <i>Asian Theatre Journal</i> 5 (1988): 1–22.<br>
+    Schechner, Richard. <i>Between Theater and Anthropology.</i> Philadelphia: University of Pennsylvania Press, 1985.
+    </p>
+
+    <h4 style="color:var(--ink-dim);text-transform:uppercase;letter-spacing:.06em;font-size:14px;margin-top:24px;">Secondary Sources — Rasa Theory and Aesthetics</h4>
+    <p class="dim" style="font-size:14.5px;">
+    Gnoli, Raniero. <i>The Aesthetic Experience According to Abhinavagupta.</i> 2nd ed. Varanasi: Chowkhamba Sanskrit Series, 1968.<br>
+    Masson, J. L., and M. V. Patwardhan. <i>Aesthetic Rapture: The Rasādhyāya of the Nāṭyaśāstra.</i> 2 vols. Poona: Deccan College, 1970.<br>
+    Pollock, Sheldon, ed. <i>A Rasa Reader: Classical Indian Aesthetics.</i> New York: Columbia University Press, 2016.
+    </p>
+
+    <h4 style="color:var(--ink-dim);text-transform:uppercase;letter-spacing:.06em;font-size:14px;margin-top:24px;">Predecessor and Series Context</h4>
+    <p class="dim" style="font-size:14.5px;">
+    Cultural Musings. <i>Series B, Part One: Vāk as the Ground of Psychological Awareness.</i> shastrasvakpsychology.culturalmusings.com.<br>
+    Cultural Musings. <i>Series B, Part Two: Śabda-Bheda: The Birth of Discrimination.</i> shastrasvakpsychology-parttwo.culturalmusings.com.<br>
+    Cultural Musings. <i>Series B, Part Three: Sāma Veda and the Birth of Affect.</i> shastrasvakpsychology-partthree.culturalmusings.com.<br>
+    Cultural Musings. <i>Series B, Part Four: Nāṭyaśāstra I: Rasa and the Architecture of Emotion.</i> shastrasvakpsychology-partfour.culturalmusings.com.
+    </p>
+  </section>
+
+  <div class="divider-orn">☆</div>
+
+  <section id="glossary">
+    <h2 class="sectiontitle" style="font-size:22px;">Glossary</h2>
+    <p class="dim" style="font-size:14.5px;">Technical terms introduced or substantially extended in the present paper; cross-references to Series B predecessor papers are provided where terms were established there.</p>
+    <dl class="glossary">
+      <dt><span class="glossterm">अभिनय</span> abhinaya</dt>
+      <dd>Literally "leading toward"; the four-fold apparatus of dramatic representation (āṅgika, vācika, sāttvika, āhārya) through which an internal bhāva is communicated from the performer toward the spectator via trained, directional channels. Distinguished from lokadharmī (everyday-naturalistic) and nāṭyadharmī (theatrically-codified) modes.</dd>
+      <dt><span class="glossterm">सामग्री</span> sāmagrī</dt>
+      <dd>Complete assembly; the ideal of a performance in which all four abhinaya-registers are simultaneously present, mutually reinforcing, and mutually consistent in their rasa-orientation — the integrated totality that makes rasa-manifestation maximally available to the sahṛdaya.</dd>
+      <dt><span class="glossterm">आङ्गिक</span> āṅgika</dt>
+      <dd>Bodily register of abhinaya; encompasses all named movements of the three tiers of the performing body (aṅga, upāṅga, pratyaṅga) including the thirteen śiro-bhedas, nine grivā-bhedas, thirty-six dṛṣṭi-bhedas, twenty-four asamyuta-hastas, and the karaṇa-aṅgahāra system.</dd>
+      <dt><span class="glossterm">करण</span> karaṇa</dt>
+      <dd>The fundamental unit of combined hand-and-foot movement in the Nāṭyaśāstra's āṅgika system; 108 in number, constituting the "phonemes" of the expressive-kinetic vocabulary, combinable into aṅgahāras (sequences). Most famously preserved in the sculptural programme of the Naṭarāja shrine at Chidambaram.</dd>
+      <dt><span class="glossterm">अङ्गहार</span> aṅgahāra</dt>
+      <dd>A composed sequence of karaṇas (between two and seven) constituting a grammatically complete expressive-kinetic phrase; thirty-two in number in the Nāṭyaśāstra's enumeration, each assigned rasa-appropriate contexts and deployment conditions.</dd>
+      <dt><span class="glossterm">दृष्टिभेद</span> dṛṣṭi-bheda</dt>
+      <dd>Named glance-type within the āṅgika-abhinaya system; thirty-six in total, subdivided into eight rasa-dṛṣṭis (one per primary rasa) and twenty-eight situational glances. The tradition's axiom — yato hasta-s tato dṛṣṭiḥ — identifies the dṛṣṭi as the element that ties the other āṅgika elements to a rasa-orientation.</dd>
+      <dt><span class="glossterm">हस्त</span> hasta</dt>
+      <dd>Hand-gesture; the āṅgika sub-system most extensively developed in the Nāṭyaśāstra and the Abhinayadarpaṇa, comprising twenty-four asamyuta-hastas (single-hand gestures) and thirteen saṃyuta-hastas (combined-hand gestures), each with rasa-assignments and extensive conventional semantic inventories.</dd>
+      <dt><span class="glossterm">वाचिक</span> vācika</dt>
+      <dd>Verbal register of abhinaya; encompasses metre (chandas), tonal colour (the four vāk-prakāras), alaṅkāra, and the ten daśarūpaka dramatic types as vehicles for rasa-production through the medium of performed speech. Continuous with Part Two's phonemic and Part Three's tonal analyses.</dd>
+      <dt><span class="glossterm">सात्त्विक</span> sāttvika</dt>
+      <dd>Psychophysiological register of abhinaya; the eight involuntary responses (stambha through pralaya) that, when produced through bhāvanā rather than simulation, constitute the most reliable anubhāva evidence of a sthāyibhāva's genuine arousal. The operative domain of the present paper's three-zone model and bhāvanā-mechanism.</dd>
+      <dt><span class="glossterm">आहार्य</span> āhārya</dt>
+      <dd>External register of abhinaya; costume, makeup, ornamentation, and stage-properties as a systematised chromatic-iconographic code whose rasa-appropriate deployment primes the sahṛdaya's categorical perception before the performance's other registers engage.</dd>
+      <dt><span class="glossterm">भावना</span> bhāvanā</dt>
+      <dd>Trained imaginative identification; the cognitive-imaginative practice through which an actor cultivates the Zone Two state in which genuine sāttvika responses arise through their standard psychophysiological pathway. Distinguished from direct volitional control (Zone One) and wholly involuntary response (Zone Three). The present paper's central technical concept for resolving the sāttvika-abhinaya problematic.</dd>
+      <dt><span class="glossterm">भावसमावेश</span> bhāva-samāveśa</dt>
+      <dd>Complete inward absorption in the bhāva; the actor's own experiential state during successful bhāvanā-grounded sāttvika-abhinaya, in which the actor's personal identity and the character's situation constitute a temporarily undivided experiential field. Named in the present paper as the technical term for production-side rasa-contact.</dd>
+      <dt><span class="glossterm">लोकधर्मी</span> lokadharmī</dt>
+      <dd>Representation following the conventions of everyday, observed worldly behaviour; distinguished from nāṭyadharmī (theatrically-codified representation) as a mode of anubhāva-production that draws on pre-theatrical familiarity rather than codified performance-vocabulary.</dd>
+      <dt><span class="glossterm">नाट्यधर्मी</span> nāṭyadharmī</dt>
+      <dd>Theatrically-codified representation; the heightened, stylised mode of abhinaya whose recognisability depends on shared training and spectatorship within a tradition, and within which the karaṇas, dṛṣṭi-bhedas, hasta-mudrās, and vāk-prakāras all operate.</dd>
+    </dl>
+  </section>
+
+  <div class="divider-orn">↗</div>
+
+  <section class="preview-box">
+    <h3>Series B: Complete Part Map (Reference)</h3>
+    <table class="partmap">
+      <tr><th>Part</th><th>Title</th><th>Psychological Stage</th></tr>
+      <tr><td>I</td><td>Vāk as the Ground of Psychological Awareness</td><td>Pre-differentiated awareness</td></tr>
+      <tr><td>II</td><td>Śabda-Bheda: The Birth of Discrimination</td><td>Differentiation / discernment</td></tr>
+      <tr><td>III</td><td>Sāma Veda and the Birth of Affect</td><td>Feeling-toned cognition</td></tr>
+      <tr><td>IV</td><td>Nāṭyaśāstra I: Rasa and the Architecture of Emotion</td><td>Aesthetic embodiment</td></tr>
+      <tr><td class="this-paper">V</td><td class="this-paper">Nāṭyaśāstra II: Abhinaya and Embodied Expression</td><td class="this-paper">This Paper · Somatic cognition</td></tr>
+      <tr><td>VI</td><td>Yoga-Śāstra: Citta-Vṛtti and Disciplined Attention</td><td>Self-regulation / will</td></tr>
+      <tr><td>VII</td><td>Proliferation of Śāstra I: Vyākaraṇa, Nyāya</td><td>Specialised cognition</td></tr>
+      <tr><td>VIII</td><td>Proliferation of Śāstra II: Arthaśāstra, Āyurveda</td><td>Social/embodied extension</td></tr>
+      <tr><td>IX</td><td>Mantra-Śāstra: Vāk Returning as Sound-Technology</td><td>Recursive self-application</td></tr>
+      <tr><td>X</td><td>Case Studies in Śabda-to-Śāstra Transmission</td><td>Applied/historical synthesis</td></tr>
+      <tr><td>XI</td><td>Dharma and Adharma: The Convergent Psychology of Order</td><td>Ethical-metaphysical synthesis</td></tr>
+      <tr><td>XII</td><td>Pratiprasava: Vāk's Return and the Handoff Beyond</td><td>Closing return</td></tr>
+    </table>
+  </section>
+
+</main>
+
+<footer class="papertail">
+  <div class="om">ॐ तत् सत्</div>
+  <div class="omtatsat">om tat sat — That is Truth</div>
+  <div class="stamp">
+    <b>Series B · Part Five</b> · Nāṭyaśāstra II: Abhinaya and Embodied Expression<br>
+    Cultural Musings · Vedic &amp; Śāstric Research Platform<br>
+    Predecessor: Series B · Part Four · shastrasvakpsychology-partfour.culturalmusings.com<br>
+    Successor: Series B · Part Six · shastrasvakpsychology-partsix.culturalmusings.com
+  </div>
+</footer>
+
+</body>
+</html>
